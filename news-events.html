@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>News & Events — Maganuru Basappa Public School</title>
+  <meta name="description" content="Latest school news, events, and announcements." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <style>
+    .global-bg {
+      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+    }
+
+    .global-bg::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -10;
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
+        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
+        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
+        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="text-slate-900 bg-white global-bg">
+
+  <!-- Top CTA Bar -->
+  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <div class="text-sm">
+        <span class="font-semibold">Admissions Open</span>
+        <span class="opacity-90">• Academic Year 2026–27</span>
+      </div>
+      <div class="flex gap-2">
+        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+          Mandatory Disclosure
+        </a>
+        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+          Download Brochure
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
+        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
+        <div class="min-w-0 flex flex-col">
+          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
+            Maganuru Basappa Public School
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
+            Taralabalu Badavane, Davanagere
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill" href="academics.html">Academics</a>
+        <a class="nav-pill" href="facilities.html">Facilities</a>
+        <a class="nav-pill" href="admissions.html">Admissions</a>
+        <a class="nav-pill" href="news-events.html">News & Events</a>
+        <a class="nav-pill" href="faq.html">FAQ</a>
+        <a class="nav-pill" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-2">
+        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
+          Apply / Enquire
+        </a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
+        <span class="text-base leading-none">☰</span>
+        <span class="menu-label hidden sm:inline">Menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
+        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
+          Apply / Enquire
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="py-12 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">News & Events</h1>
+      <p class="mt-3 text-lg text-slate-700">Stay updated with the latest happenings at school.</p>
+    </div>
+  </section>
+
+  <!-- Latest News -->
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Latest Updates</h2>
+
+      <div class="space-y-6">
+        <!-- News 1 -->
+        <div class="rounded-2xl overflow-hidden card-premium">
+          <img src="assets/img/news/news1.jpg" alt="Science Fair" class="h-48 w-full object-cover" />
+          <div class="p-6">
+            <p class="text-xs font-semibold text-slate-600 uppercase">April 15, 2026</p>
+            <h3 class="font-bold text-lg mt-2">Science & Innovation Fair 2026</h3>
+            <p class="text-slate-700 mt-3">
+              Our annual Science & Innovation Fair was a grand success! Students showcased 45+ projects ranging from environmental solutions to AI applications. Parents and teachers were impressed by the creative thinking and practical implementations.
+            </p>
+            <a href="#" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-slate-900 hover:underline">
+              Read More →
+            </a>
+          </div>
+        </div>
+
+        <!-- News 2 -->
+        <div class="rounded-2xl overflow-hidden card-premium">
+          <img src="assets/img/news/news2.jpg" alt="Sports Day" class="h-48 w-full object-cover" />
+          <div class="p-6">
+            <p class="text-xs font-semibold text-slate-600 uppercase">March 28, 2026</p>
+            <h3 class="font-bold text-lg mt-2">Annual Sports Day 2026 – A Day of Champions</h3>
+            <p class="text-slate-700 mt-3">
+              Our Annual Sports Day was electrifying! Students competed fiercely in cricket, football, athletics, badminton and more. House captains led their teams with great spirit. Parents cheered enthusiastically as their children crossed finish lines!
+            </p>
+            <a href="#" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-slate-900 hover:underline">
+              Read More →
+            </a>
+          </div>
+        </div>
+
+        <!-- News 3 -->
+        <div class="rounded-2xl overflow-hidden card-premium">
+          <img src="assets/img/news/news3.jpg" alt="Founders Day" class="h-48 w-full object-cover" />
+          <div class="p-6">
+            <p class="text-xs font-semibold text-slate-600 uppercase">February 14, 2026</p>
+            <h3 class="font-bold text-lg mt-2">Founders' Day Celebration</h3>
+            <p class="text-slate-700 mt-3">
+              We celebrated Founders' Day with great enthusiasm! Students performed cultural dances, skits, and songs. The principal addressed the gathering about the school's legacy and vision for the future. Cake and sweets were distributed to all.
+            </p>
+            <a href="#" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-slate-900 hover:underline">
+              Read More →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Events -->
+  <section class="py-14 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Upcoming Events</h2>
+
+      <div class="space-y-4">
+        <!-- Event 1 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-start gap-4">
+            <div class="shrink-0 text-3xl">📚</div>
+            <div class="flex-1">
+              <h3 class="font-bold text-lg">Summer Camp 2026</h3>
+              <p class="text-sm text-slate-600 mt-1">June 1–15, 2026</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Fun-filled educational activities including coding, sports, arts, and STEM workshops for all classes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-start gap-4">
+            <div class="shrink-0 text-3xl">🎭</div>
+            <div class="flex-1">
+              <h3 class="font-bold text-lg">Annual Day Celebration</h3>
+              <p class="text-sm text-slate-600 mt-1">March 20, 2027</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Showcase of student talent through cultural performances, awards distribution, and recognition of toppers.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-start gap-4">
+            <div class="shrink-0 text-3xl">🌍</div>
+            <div class="flex-1">
+              <h3 class="font-bold text-lg">Educational Field Trips</h3>
+              <p class="text-sm text-slate-600 mt-1">Throughout the year</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Visits to science centers, historical sites, and nature reserves to enhance experiential learning.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-start gap-4">
+            <div class="shrink-0 text-3xl">🎓</div>
+            <div class="flex-1">
+              <h3 class="font-bold text-lg">Skill Development Workshops</h3>
+              <p class="text-sm text-slate-600 mt-1">Monthly programs</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Guest lectures, career counseling, and skill-building sessions for students preparing for board exams.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- School Calendar -->
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Annual Calendar 2026–27</h2>
+
+      <div class="rounded-2xl overflow-hidden border border-slate-200">
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead>
+              <tr class="bg-slate-900 text-white">
+                <th class="px-4 py-3 text-left">Event</th>
+                <th class="px-4 py-3 text-left">Month</th>
+                <th class="px-4 py-3 text-left">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-t border-slate-200 bg-white hover:bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Admissions Close</td>
+                <td class="px-4 py-3">May 31</td>
+                <td class="px-4 py-3 text-xs">Seats fill fast</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Academic Year Begins</td>
+                <td class="px-4 py-3">June 1</td>
+                <td class="px-4 py-3 text-xs">Classes for all</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-white hover:bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Summer Vacation</td>
+                <td class="px-4 py-3">May 15 – May 31</td>
+                <td class="px-4 py-3 text-xs">School closed</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Mid-Term Exams</td>
+                <td class="px-4 py-3">September</td>
+                <td class="px-4 py-3 text-xs">Classes I–X</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-white hover:bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Diwali Break</td>
+                <td class="px-4 py-3">October</td>
+                <td class="px-4 py-3 text-xs">5–7 days</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Board Exams Begin</td>
+                <td class="px-4 py-3">February</td>
+                <td class="px-4 py-3 text-xs">Classes X & XII</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-white hover:bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Founders' Day</td>
+                <td class="px-4 py-3">February 14</td>
+                <td class="px-4 py-3 text-xs">Celebration</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Annual Sports Day</td>
+                <td class="px-4 py-3">March</td>
+                <td class="px-4 py-3 text-xs">All classes</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-white hover:bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Annual Day</td>
+                <td class="px-4 py-3">March 20</td>
+                <td class="px-4 py-3 text-xs">Grand celebration</td>
+              </tr>
+              <tr class="border-t border-slate-200 bg-slate-50">
+                <td class="px-4 py-3 font-semibold">Academic Year Ends</td>
+                <td class="px-4 py-3">May 14</td>
+                <td class="px-4 py-3 text-xs">Final day</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-12">
+    <div class="mx-auto max-w-7xl px-4 text-center">
+      <h2 class="text-2xl font-extrabold">Stay Connected</h2>
+      <p class="mt-2 text-slate-700">Subscribe to our newsletter for event updates and announcements.</p>
+      <div class="mt-6 flex gap-3 justify-center flex-wrap">
+        <a href="contact.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold">
+          Contact School
+        </a>
+        <a href="admissions.html" class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold border border-slate-900 text-slate-900 hover:bg-slate-50">
+          Enroll Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/60 bg-transparent">
+    <div class="mx-auto max-w-7xl px-4 py-12">
+      <div class="grid gap-10 lg:grid-cols-3">
+        <div>
+          <div class="font-extrabold text-lg">Contact Us</div>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            #2037, Basava Mantapa,<br>
+            Taralabalu Badavane,<br>
+            Vidyanagara, Davanagere – 577005<br>
+            Karnataka
+          </p>
+          <div class="mt-4 space-y-2 text-sm">
+            <p>
+              <span class="font-semibold text-slate-900">Email:</span>
+              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
+                maganurubasappaschool@gmail.com
+              </a>
+            </p>
+            <p>
+              <span class="font-semibold text-slate-900">Phone:</span>
+              <a href="tel:+919999999999" class="text-slate-700 hover:underline">
+                +91 99999 99999
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Quick Links</div>
+          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
+            <a class="hover:underline" href="about.html">About</a>
+            <a class="hover:underline" href="academics.html">Academics</a>
+            <a class="hover:underline" href="facilities.html">Facilities</a>
+            <a class="hover:underline" href="admissions.html">Admissions</a>
+            <a class="hover:underline" href="results.html">Results</a>
+            <a class="hover:underline" href="news-events.html">News & Events</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Office Hours</div>
+          <div class="mt-4 text-sm text-slate-600 space-y-1">
+            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
+            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+        <div>
+          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
+        </div>
+        <div>
+          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hi,%20tell%20me%20about%20upcoming%20events" target="_blank" rel="noopener"
+    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
+    title="Chat on WhatsApp">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
+    </svg>
+  </a>
+
+  <script src="assets/js/shared.js"></script>
+</body>
+
+</html>
