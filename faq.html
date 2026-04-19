@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQ — Maganuru Basappa Public School</title>
+  <meta name="description" content="Frequently asked questions about admissions, academics, and facilities." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <style>
+    .global-bg {
+      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+    }
+
+    .global-bg::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -10;
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
+        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
+        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
+        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="text-slate-900 bg-white global-bg">
+
+  <!-- Top CTA Bar -->
+  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <div class="text-sm">
+        <span class="font-semibold">Admissions Open</span>
+        <span class="opacity-90">• Academic Year 2026–27</span>
+      </div>
+      <div class="flex gap-2">
+        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+          Mandatory Disclosure
+        </a>
+        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+          Download Brochure
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
+        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
+        <div class="min-w-0 flex flex-col">
+          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
+            Maganuru Basappa Public School
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
+            Taralabalu Badavane, Davanagere
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill" href="academics.html">Academics</a>
+        <a class="nav-pill" href="facilities.html">Facilities</a>
+        <a class="nav-pill" href="admissions.html">Admissions</a>
+        <a class="nav-pill" href="news-events.html">News & Events</a>
+        <a class="nav-pill" href="faq.html">FAQ</a>
+        <a class="nav-pill" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-2">
+        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
+          Apply / Enquire
+        </a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
+        <span class="text-base leading-none">☰</span>
+        <span class="menu-label hidden sm:inline">Menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
+        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
+          Apply / Enquire
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="py-12 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">Frequently Asked Questions</h1>
+      <p class="mt-3 text-lg text-slate-700">Find answers to common questions about our school.</p>
+    </div>
+  </section>
+
+  <!-- FAQ Sections -->
+  <section class="py-14">
+    <div class="mx-auto max-w-3xl px-4">
+      <!-- Admissions FAQ -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-extrabold tracking-tight mb-6">Admissions</h2>
+        <div class="space-y-3">
+          <!-- Q1 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>When do admissions open?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Admissions for the academic year 2026–27 open from April 1, 2026. Early registration is recommended as seats are limited.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>What documents are required for admission?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700 mb-2">Required documents include:</p>
+              <ul class="text-sm text-slate-700 space-y-1 ml-4">
+                <li>• Birth Certificate (attested copy)</li>
+                <li>• Aadhar Card (child & parents)</li>
+                <li>• Previous School Transfer Certificate</li>
+                <li>• Last 2 years report cards</li>
+                <li>• Parents' Photo ID</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>Is there an entrance test for admission?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                For Classes I–V, admission is based on previous academic records. For Classes VI onwards, a simple assessment test is conducted to evaluate existing knowledge and aptitude.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>Are scholarships available?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Yes, merit-based and need-based scholarships are available for deserving students. Contact the school office for detailed information on eligibility criteria and application process.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Academics FAQ -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-extrabold tracking-tight mb-6">Academics</h2>
+        <div class="space-y-3">
+          <!-- Q5 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>What curriculum does the school follow?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                We follow the CBSE (Central Board of Secondary Education) curriculum from Nursery to Class X. This ensures a balanced approach to academic excellence and holistic development.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>What are the school hours?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Pre-Primary: 9:00 AM – 12:30 PM<br>
+                Primary & Upper Primary: 9:00 AM – 1:30 PM<br>
+                High School: 9:00 AM – 2:00 PM<br>
+                (May vary with examination schedules)
+              </p>
+            </div>
+          </div>
+
+          <!-- Q7 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>Do you offer coaching for competitive exams?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Yes, for Class VIII–X students, we offer guidance and coaching for competitive exams like JEE, NEET, and KVPY through dedicated sessions during school hours.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Facilities FAQ -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-extrabold tracking-tight mb-6">Facilities</h2>
+        <div class="space-y-3">
+          <!-- Q8 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>Is transport provided?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Yes, we provide safe and reliable transport from various locations in and around Davanagere. Buses are equipped with GPS tracking and trained drivers. Transport charges are billed separately.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q9 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>What meals are provided?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Nutritious, hygienic meals prepared fresh daily are provided to all students. We ensure a balanced diet with vegetables, proteins, and dairy. Special dietary needs are accommodated.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q10 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>Can we schedule a campus visit?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Absolutely! We encourage parents and students to visit our campus. Contact the school office at maganurubasappaschool@gmail.com or call +91 99999 99999 to schedule a visit during office hours (9 AM – 4 PM, Mon–Sat).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fees & Payment FAQ -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-extrabold tracking-tight mb-6">Fees & Payment</h2>
+        <div class="space-y-3">
+          <!-- Q11 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>What is the fee structure?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700 mb-2">Monthly fees (2026–27):</p>
+              <ul class="text-sm text-slate-700 space-y-1 ml-4">
+                <li>• Nursery – KG: ₹3,500/month</li>
+                <li>• Classes I–V: ₹4,500/month</li>
+                <li>• Classes VI–VIII: ₹5,500/month</li>
+                <li>• Classes IX–X: ₹6,500/month</li>
+              </ul>
+              <p class="text-sm text-slate-700 mt-2">Registration fee (one-time): ₹5,000. Books and uniforms billed separately.</p>
+            </div>
+          </div>
+
+          <!-- Q12 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>Are payment plans available?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Yes, flexible payment options are available. Parents can choose monthly, quarterly, or annual payment. Special arrangements for scholarships can be discussed with the school office.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q13 -->
+          <div class="faq-item rounded-2xl border border-slate-200 overflow-hidden bg-white">
+            <button class="faq-btn w-full flex items-center justify-between px-6 py-4 font-semibold text-left hover:bg-slate-50 transition">
+              <span>What if fees are delayed?</span>
+              <span class="faq-icon text-xl leading-none">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-4">
+              <p class="text-sm text-slate-700">
+                Regular payment of fees is important for continuity of education. We encourage parents to pay on time. For genuine hardships, parents can contact the school office to discuss payment arrangements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Still Have Questions? -->
+  <section class="py-12 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 text-center">
+      <h2 class="text-2xl font-extrabold">Didn't find your answer?</h2>
+      <p class="mt-3 text-slate-700">Get in touch with our team.</p>
+      <div class="mt-6 flex gap-3 justify-center flex-wrap">
+        <a href="contact.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold">
+          Contact Us
+        </a>
+        <a href="admissions.html" class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold border border-slate-900 text-slate-900 hover:bg-white">
+          Quick Enquiry
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/60 bg-transparent">
+    <div class="mx-auto max-w-7xl px-4 py-12">
+      <div class="grid gap-10 lg:grid-cols-3">
+        <div>
+          <div class="font-extrabold text-lg">Contact Us</div>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            #2037, Basava Mantapa,<br>
+            Taralabalu Badavane,<br>
+            Vidyanagara, Davanagere – 577005<br>
+            Karnataka
+          </p>
+          <div class="mt-4 space-y-2 text-sm">
+            <p>
+              <span class="font-semibold text-slate-900">Email:</span>
+              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
+                maganurubasappaschool@gmail.com
+              </a>
+            </p>
+            <p>
+              <span class="font-semibold text-slate-900">Phone:</span>
+              <a href="tel:+919999999999" class="text-slate-700 hover:underline">
+                +91 99999 99999
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Quick Links</div>
+          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
+            <a class="hover:underline" href="about.html">About</a>
+            <a class="hover:underline" href="academics.html">Academics</a>
+            <a class="hover:underline" href="facilities.html">Facilities</a>
+            <a class="hover:underline" href="admissions.html">Admissions</a>
+            <a class="hover:underline" href="results.html">Results</a>
+            <a class="hover:underline" href="news-events.html">News & Events</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Office Hours</div>
+          <div class="mt-4 text-sm text-slate-600 space-y-1">
+            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
+            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+        <div>
+          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
+        </div>
+        <div>
+          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hi,%20I%20have%20a%20question%20about%20the%20school" target="_blank" rel="noopener"
+    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
+    title="Chat on WhatsApp">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
+    </svg>
+  </a>
+
+  <script src="assets/js/shared.js"></script>
+</body>
+
+</html>

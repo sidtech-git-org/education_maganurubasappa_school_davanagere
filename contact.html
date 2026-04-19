@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — Maganuru Basappa Public School</title>
+  <meta name="description" content="Contact information and location of Maganuru Basappa Public School." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <style>
+    .global-bg {
+      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+    }
+
+    .global-bg::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -10;
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
+        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
+        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
+        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="text-slate-900 bg-white global-bg">
+
+  <!-- Top CTA Bar -->
+  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <div class="text-sm">
+        <span class="font-semibold">Admissions Open</span>
+        <span class="opacity-90">• Academic Year 2026–27</span>
+      </div>
+      <div class="flex gap-2">
+        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+          Mandatory Disclosure
+        </a>
+        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+          Download Brochure
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
+        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
+        <div class="min-w-0 flex flex-col">
+          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
+            Maganuru Basappa Public School
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
+            Taralabalu Badavane, Davanagere
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill" href="academics.html">Academics</a>
+        <a class="nav-pill" href="facilities.html">Facilities</a>
+        <a class="nav-pill" href="admissions.html">Admissions</a>
+        <a class="nav-pill" href="news-events.html">News & Events</a>
+        <a class="nav-pill" href="faq.html">FAQ</a>
+        <a class="nav-pill" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-2">
+        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
+          Apply / Enquire
+        </a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
+        <span class="text-base leading-none">☰</span>
+        <span class="menu-label hidden sm:inline">Menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
+        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
+          Apply / Enquire
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="py-12 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">Get in Touch</h1>
+      <p class="mt-3 text-lg text-slate-700">We'd love to hear from you. Contact us anytime!</p>
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="grid gap-8 md:grid-cols-3">
+        <!-- Address -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="text-4xl mb-3">📍</div>
+          <h3 class="font-bold text-lg mb-3">Address</h3>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            #2037, Basava Mantapa,<br>
+            Taralabalu Badavane,<br>
+            Vidyanagara,<br>
+            Davanagere – 577005<br>
+            Karnataka, India
+          </p>
+        </div>
+
+        <!-- Phone -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="text-4xl mb-3">📞</div>
+          <h3 class="font-bold text-lg mb-3">Phone</h3>
+          <p class="text-sm text-slate-700 mb-2">
+            <span class="font-semibold">Main:</span><br>
+            <a href="tel:+919986187484" class="text-slate-700 hover:underline">+91 99861 87484</a>
+          </p>
+          <p class="text-sm text-slate-700">
+            <span class="font-semibold">WhatsApp:</span><br>
+            <a href="https://wa.me/919986187484" target="_blank" rel="noopener" class="text-green-600 hover:underline font-semibold">Chat on WhatsApp</a>
+          </p>
+        </div>
+
+        <!-- Email -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="text-4xl mb-3">✉️</div>
+          <h3 class="font-bold text-lg mb-3">Email</h3>
+          <p class="text-sm text-slate-700 mb-2">
+            <span class="font-semibold">General:</span><br>
+            <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
+              maganurubasappaschool@gmail.com
+            </a>
+          </p>
+          <p class="text-sm text-slate-700">
+            <span class="font-semibold">Principal:</span><br>
+            <a href="mailto:principal@maganurubasappa.edu" class="text-slate-700 hover:underline">
+              principal@maganurubasappa.edu
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Office Hours -->
+  <section class="py-14 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Office Hours</h2>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <h3 class="font-bold text-lg mb-4">School Days</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <div class="flex justify-between">
+              <span>Monday – Saturday</span>
+              <span class="font-semibold">9:00 AM – 4:00 PM</span>
+            </div>
+            <div class="flex justify-between">
+              <span>Sunday</span>
+              <span class="font-semibold text-red-600">Closed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <h3 class="font-bold text-lg mb-4">Holidays</h3>
+          <div class="space-y-2 text-sm text-slate-700">
+            <p>• School follows government holidays</p>
+            <p>• Summer break: May 15 – May 31</p>
+            <p>• For full holiday list, see annual calendar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="py-14">
+    <div class="mx-auto max-w-3xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-2">Send us a Message</h2>
+      <p class="text-slate-700 mb-8">Fill out the form below and click "Send via WhatsApp" to reach us directly.</p>
+
+      <form id="contactForm" class="space-y-4">
+        <div class="grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="block text-sm font-semibold mb-2">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" required class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="Your name" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2">Email *</label>
+            <input type="email" id="email" name="email" required class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="your@email.com" />
+          </div>
+        </div>
+
+        <div class="grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="block text-sm font-semibold mb-2">Phone *</label>
+            <input type="tel" id="phone" name="phone" required class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="+91 98765 43210" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2">Subject *</label>
+            <select id="subject" name="subject" required class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900">
+              <option value="">Select Subject</option>
+              <option value="Admissions Enquiry">Admissions Enquiry</option>
+              <option value="Academics">Academics</option>
+              <option value="Facilities">Facilities</option>
+              <option value="General Question">General Question</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold mb-2">Message *</label>
+          <textarea id="message" name="message" rows="6" required class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="Tell us more..."></textarea>
+        </div>
+
+        <button type="submit" class="w-full btn-primary rounded-xl px-6 py-3 font-semibold text-white text-lg inline-flex items-center justify-center gap-2 hover:scale-[1.02] transition">
+          <span>📱</span>
+          Send via WhatsApp
+        </button>
+      </form>
+
+      <div class="mt-6 p-4 bg-green-50 border border-green-200 rounded-xl">
+        <p class="text-sm text-green-800">
+          <span class="font-semibold">✓ Secure & Direct:</span> Your message will be sent directly to WhatsApp. No email confirmation needed!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="py-14 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Location</h2>
+      
+      <div class="rounded-2xl overflow-hidden border border-slate-200 h-96">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3869.7525878437766!2d75.91899!3d14.465833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb8f8d0f8d0f8d1%3A0x0!2sTagalabalu%20Badavane%2C%20Davanagere!5e0!3m2!1sen!2sin!4v1234567890"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Quick Links</h2>
+
+      <div class="grid gap-4 md:grid-cols-2">
+        <a href="admissions.html" class="rounded-2xl bg-white border border-slate-200 p-6 hover:shadow-md transition flex items-center justify-between">
+          <span class="font-semibold">Start Admission Process</span>
+          <span>→</span>
+        </a>
+        <a href="faq.html" class="rounded-2xl bg-white border border-slate-200 p-6 hover:shadow-md transition flex items-center justify-between">
+          <span class="font-semibold">Frequently Asked Questions</span>
+          <span>→</span>
+        </a>
+        <a href="academics.html" class="rounded-2xl bg-white border border-slate-200 p-6 hover:shadow-md transition flex items-center justify-between">
+          <span class="font-semibold">Academics & Fee Structure</span>
+          <span>→</span>
+        </a>
+        <a href="facilities.html" class="rounded-2xl bg-white border border-slate-200 p-6 hover:shadow-md transition flex items-center justify-between">
+          <span class="font-semibold">Campus Tour</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/60 bg-transparent">
+    <div class="mx-auto max-w-7xl px-4 py-12">
+      <div class="grid gap-10 lg:grid-cols-3">
+        <div>
+          <div class="font-extrabold text-lg">Contact Us</div>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            #2037, Basava Mantapa,<br>
+            Taralabalu Badavane,<br>
+            Vidyanagara, Davanagere – 577005<br>
+            Karnataka
+          </p>
+          <div class="mt-4 space-y-2 text-sm">
+            <p>
+              <span class="font-semibold text-slate-900">Email:</span>
+              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
+                maganurubasappaschool@gmail.com
+              </a>
+            </p>
+            <p>
+              <span class="font-semibold text-slate-900">Phone:</span>
+              <a href="tel:+919986187484" class="text-slate-700 hover:underline">
+                +91 99861 87484
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Quick Links</div>
+          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
+            <a class="hover:underline" href="about.html">About</a>
+            <a class="hover:underline" href="academics.html">Academics</a>
+            <a class="hover:underline" href="facilities.html">Facilities</a>
+            <a class="hover:underline" href="admissions.html">Admissions</a>
+            <a class="hover:underline" href="results.html">Results</a>
+            <a class="hover:underline" href="news-events.html">News & Events</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Office Hours</div>
+          <div class="mt-4 text-sm text-slate-600 space-y-1">
+            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
+            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+        <div>
+          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
+        </div>
+        <div>
+          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/919986187484?text=Hi,%20I'd%20like%20to%20get%20in%20touch%20with%20the%20school" target="_blank" rel="noopener"
+    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
+    title="Chat on WhatsApp">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
+    </svg>
+  </a>
+
+  <script src="assets/js/shared.js"></script>
+  <script>
+    // WhatsApp Form Handler
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value.trim();
+
+      // Validate fields
+      if (!fullName || !email || !phone || !subject || !message) {
+        alert('Please fill in all fields');
+        return;
+      }
+
+      // Format WhatsApp message
+      const whatsappMessage = `Hello,\n\nName: ${fullName}\nEmail: ${email}\nPhone: ${phone}\nSubject: ${subject}\n\nMessage:\n${message}`;
+
+      // Encode message for URL
+      const encodedMessage = encodeURIComponent(whatsappMessage);
+
+      // WhatsApp number (India: +91 9986187484)
+      const whatsappNumber = '919986187484';
+
+      // Open WhatsApp
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, '_blank');
+
+      // Optional: Show success message
+      alert('Opening WhatsApp. Please send the message to confirm your enquiry.');
+
+      // Reset form
+      document.getElementById('contactForm').reset();
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Board Results & Testimonials — Maganuru Basappa Public School</title>
+  <meta name="description" content="CBSE board exam results and student success stories." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <style>
+    .global-bg {
+      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+    }
+
+    .global-bg::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -10;
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
+        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
+        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
+        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="text-slate-900 bg-white global-bg">
+
+  <!-- Top CTA Bar -->
+  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <div class="text-sm">
+        <span class="font-semibold">Admissions Open</span>
+        <span class="opacity-90">• Academic Year 2026–27</span>
+      </div>
+      <div class="flex gap-2">
+        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+          Mandatory Disclosure
+        </a>
+        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+          Download Brochure
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
+        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
+        <div class="min-w-0 flex flex-col">
+          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
+            Maganuru Basappa Public School
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
+            Taralabalu Badavane, Davanagere
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-sm">
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill" href="academics.html">Academics</a>
+        <a class="nav-pill" href="facilities.html">Facilities</a>
+        <a class="nav-pill" href="admissions.html">Admissions</a>
+        <a class="nav-pill" href="news-events.html">News & Events</a>
+        <a class="nav-pill" href="faq.html">FAQ</a>
+        <a class="nav-pill" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-2">
+        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
+          Apply / Enquire
+        </a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
+        <span class="text-base leading-none">☰</span>
+        <span class="menu-label hidden sm:inline">Menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
+        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
+        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
+          Apply / Enquire
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="py-12 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">Results & Success Stories</h1>
+      <p class="mt-3 text-lg text-slate-700">Our students' achievements and proud moments.</p>
+    </div>
+  </section>
+
+  <!-- Board Results -->
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">CBSE Board Results</h2>
+
+      <div class="space-y-6">
+        <!-- Class X Results -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <h3 class="font-bold text-xl mb-4">Class X (2025)</h3>
+          <div class="grid gap-4 md:grid-cols-4">
+            <div class="text-center p-4 rounded-xl bg-blue-50 border border-blue-100">
+              <div class="text-3xl font-bold text-slate-900">98.2%</div>
+              <p class="text-sm text-slate-600 mt-1">Average Score</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-green-50 border border-green-100">
+              <div class="text-3xl font-bold text-slate-900">100%</div>
+              <p class="text-sm text-slate-600 mt-1">Pass Rate</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-amber-50 border border-amber-100">
+              <div class="text-3xl font-bold text-slate-900">28</div>
+              <p class="text-sm text-slate-600 mt-1">Distinction (90%+)</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-purple-50 border border-purple-100">
+              <div class="text-3xl font-bold text-slate-900">156</div>
+              <p class="text-sm text-slate-600 mt-1">Total Students</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Class XII Results -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <h3 class="font-bold text-xl mb-4">Class XII (2025)</h3>
+          <div class="grid gap-4 md:grid-cols-4">
+            <div class="text-center p-4 rounded-xl bg-blue-50 border border-blue-100">
+              <div class="text-3xl font-bold text-slate-900">96.8%</div>
+              <p class="text-sm text-slate-600 mt-1">Average Score</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-green-50 border border-green-100">
+              <div class="text-3xl font-bold text-slate-900">100%</div>
+              <p class="text-sm text-slate-600 mt-1">Pass Rate</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-amber-50 border border-amber-100">
+              <div class="text-3xl font-bold text-slate-900">22</div>
+              <p class="text-sm text-slate-600 mt-1">Distinction (85%+)</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-purple-50 border border-purple-100">
+              <div class="text-3xl font-bold text-slate-900">98</div>
+              <p class="text-sm text-slate-600 mt-1">Total Students</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 p-6 bg-green-50 border-l-4 border-green-500 rounded">
+        <p class="text-sm text-slate-700">
+          <strong>Note:</strong> Results showcase consistent excellence. For detailed result statistics and toppers list, please contact the school office.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Scorers -->
+  <section class="py-14 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Notable Achievers</h2>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
+          <div class="text-4xl mb-3">🏆</div>
+          <h3 class="font-bold text-lg">Merit Scholarships</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            50+ students awarded scholarships for higher education at prestigious colleges nationwide.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
+          <div class="text-4xl mb-3">🎖️</div>
+          <h3 class="font-bold text-lg">National Exams</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Students cleared JEE, NEET, KVPY and other competitive exams with flying colors.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
+          <div class="text-4xl mb-3">⭐</div>
+          <h3 class="font-bold text-lg">Sports Excellence</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Student athletes excelled at district and state-level sports competitions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Parent & Student Testimonials</h2>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <!-- Testimonial 1 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-center gap-1 mb-3">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-slate-700 mb-4">
+            "My child has grown in confidence and academics. The teachers are caring and the environment is very supportive. We're happy with our choice."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-slate-200"></div>
+            <div>
+              <p class="font-semibold">Rajesh Kumar</p>
+              <p class="text-xs text-slate-600">Parent, Class V</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-center gap-1 mb-3">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-slate-700 mb-4">
+            "I scored 97% in Class X! The rigorous approach, supportive teachers, and healthy competition made a huge difference."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-slate-200"></div>
+            <div>
+              <p class="font-semibold">Priya Sharma</p>
+              <p class="text-xs text-slate-600">Student, Class X Topper</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-center gap-1 mb-3">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-slate-700 mb-4">
+            "The co-curricular activities here are amazing! Sports, arts, and cultural programs helped me discover my talents."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-slate-200"></div>
+            <div>
+              <p class="font-semibold">Arjun Patel</p>
+              <p class="text-xs text-slate-600">Student, Class VIII</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6">
+          <div class="flex items-center gap-1 mb-3">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-slate-700 mb-4">
+            "Excellent infrastructure, dedicated staff, and a focus on both academics and values. Truly a complete educational experience."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-slate-200"></div>
+            <div>
+              <p class="font-semibold">Anjali Gupta</p>
+              <p class="text-xs text-slate-600">Parent, Class III</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-12 bg-gradient-to-r from-slate-900 to-slate-800 text-white">
+    <div class="mx-auto max-w-7xl px-4 text-center">
+      <h2 class="text-3xl font-extrabold">Be Part of Our Success Story</h2>
+      <p class="mt-3 text-slate-300">Enroll your child and witness excellence in action.</p>
+      <div class="mt-6 flex gap-3 justify-center flex-wrap">
+        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold">
+          Apply Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold border border-white text-white hover:bg-white/10">
+          Schedule Visit
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/60 bg-transparent">
+    <div class="mx-auto max-w-7xl px-4 py-12">
+      <div class="grid gap-10 lg:grid-cols-3">
+        <div>
+          <div class="font-extrabold text-lg">Contact Us</div>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            #2037, Basava Mantapa,<br>
+            Taralabalu Badavane,<br>
+            Vidyanagara, Davanagere – 577005<br>
+            Karnataka
+          </p>
+          <div class="mt-4 space-y-2 text-sm">
+            <p>
+              <span class="font-semibold text-slate-900">Email:</span>
+              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
+                maganurubasappaschool@gmail.com
+              </a>
+            </p>
+            <p>
+              <span class="font-semibold text-slate-900">Phone:</span>
+              <a href="tel:+919999999999" class="text-slate-700 hover:underline">
+                +91 99999 99999
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Quick Links</div>
+          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
+            <a class="hover:underline" href="about.html">About</a>
+            <a class="hover:underline" href="academics.html">Academics</a>
+            <a class="hover:underline" href="facilities.html">Facilities</a>
+            <a class="hover:underline" href="admissions.html">Admissions</a>
+            <a class="hover:underline" href="results.html">Results</a>
+            <a class="hover:underline" href="news-events.html">News & Events</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-extrabold text-lg">Office Hours</div>
+          <div class="mt-4 text-sm text-slate-600 space-y-1">
+            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
+            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
+        <div>
+          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
+        </div>
+        <div>
+          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hi,%20I%20want%20to%20learn%20about%20school%20results" target="_blank" rel="noopener"
+    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
+    title="Chat on WhatsApp">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
+    </svg>
+  </a>
+
+  <script src="assets/js/shared.js"></script>
+</body>
+
+</html>
