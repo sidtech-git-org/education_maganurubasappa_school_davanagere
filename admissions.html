@@ -2,21 +2,63 @@
 <html lang="en">
 
 <head>
+
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Admissions — Maganuru Basappa Public School</title>
-  <meta name="description" content="Admission process, timeline, and enquiry form for Maganuru Basappa Public School." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1" />
 
+  <title>
+    Admissions — Maganuru Basappa Public School
+  </title>
+
+  <meta name="description"
+    content="Admissions Open for 2026–27. Apply online for CBSE & State Board admissions at Maganuru Basappa Public School." />
+
+  <!-- Fonts -->
+  <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    .global-bg {
-      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+
+    :root {
+      --brand-navy: #07111f;
+      --brand-navy-2: #0f2747;
+      --brand-gold: #c8a24a;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    .h-font {
+      font-family: 'Fraunces', serif;
+    }
+
+    .section-title {
+      letter-spacing: -0.03em;
+      line-height: 1;
     }
 
     .global-bg::before {
@@ -24,385 +66,1138 @@
       position: fixed;
       inset: 0;
       z-index: -10;
+
       background:
-        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
-        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
-        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
-        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
-      pointer-events: none;
+        radial-gradient(circle at top left,
+          rgba(15,39,71,0.12),
+          transparent 40%),
+
+        radial-gradient(circle at bottom right,
+          rgba(200,162,74,0.08),
+          transparent 35%);
     }
+
+    .btn-primary {
+      background:
+        linear-gradient(135deg,
+          var(--brand-gold),
+          #e4c878);
+
+      color: #07111f;
+
+      transition: all .35s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+
+      box-shadow:
+        0 15px 30px rgba(200,162,74,0.25);
+    }
+
+    .nav-pill {
+      position: relative;
+      padding: 10px 16px;
+      border-radius: 999px;
+      transition: all .3s ease;
+    }
+
+    .nav-pill:hover {
+      background: rgba(15,23,42,0.05);
+    }
+
+    .nav-pill::after {
+      content: '';
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 5px;
+      height: 2px;
+      background: var(--brand-gold);
+      transform: scaleX(0);
+      transition: transform .3s ease;
+    }
+
+    .nav-pill:hover::after {
+      transform: scaleX(1);
+    }
+
+    .card-premium {
+      background: rgba(255,255,255,0.75);
+
+      backdrop-filter: blur(14px);
+
+      border: 1px solid rgba(255,255,255,0.3);
+
+      box-shadow:
+        0 10px 30px rgba(2,6,23,0.08),
+        0 2px 10px rgba(2,6,23,0.05);
+
+      transition: all .4s ease;
+    }
+
+    .card-premium:hover {
+      transform: translateY(-8px);
+
+      box-shadow:
+        0 25px 60px rgba(2,6,23,0.16);
+    }
+
+    .hero-overlay {
+      background:
+        linear-gradient(to right,
+          rgba(0,0,0,0.8),
+          rgba(0,0,0,0.45),
+          rgba(0,0,0,0.2));
+    }
+
+    input,
+    select,
+    textarea {
+
+      width: 100%;
+      padding: 16px 18px;
+
+      border-radius: 18px;
+
+      border: 1px solid #cbd5e1;
+
+      background: white;
+
+      outline: none;
+
+      transition: all .3s ease;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+
+      border-color: var(--brand-gold);
+
+      box-shadow:
+        0 0 0 4px rgba(200,162,74,0.15);
+    }
+
   </style>
+
 </head>
 
-<body class="text-slate-900 bg-white global-bg">
+<body class="global-bg">
 
-  <!-- Top CTA Bar -->
-  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
-    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+  <!-- TOP BAR -->
+  <div class="sticky top-0 z-50 text-white"
+    style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col sm:flex-row gap-2 items-center justify-between">
+
       <div class="text-sm">
-        <span class="font-semibold">Admissions Open</span>
-        <span class="opacity-90">• Academic Year 2026–27</span>
+        Admissions Open • Academic Year 2026–27
       </div>
-      <div class="flex gap-2">
-        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+
+      <div class="flex gap-3">
+
+        <a href="#"
+          class="rounded-lg bg-white/10 px-4 py-2 text-sm hover:bg-white/20 transition">
+
           Mandatory Disclosure
+
         </a>
-        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+
+        <a href="#"
+          class="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 transition">
+
           Download Brochure
+
         </a>
+
       </div>
+
     </div>
+
   </div>
 
-  <!-- Header / Navbar -->
-  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
-    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
-      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
-        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
-        <div class="min-w-0 flex flex-col">
-          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
-            Maganuru Basappa Public School
+  <!-- NAVBAR -->
+  <header class="sticky top-12 z-40 border-b border-white/10 bg-white/70 backdrop-blur-2xl">
+
+    <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+
+      <a href="index.html"
+        class="flex items-center gap-4">
+
+        <img
+          src="assets/img/images.jpg"
+          class="h-14 w-14 rounded-2xl object-contain shadow-lg"
+          alt="Logo" />
+
+        <div>
+
+          <div class="font-black text-lg leading-tight">
+            Maganuru Basappa
+            Public School
           </div>
-          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
-            Taralabalu Badavane, Davanagere
+
+          <div class="text-xs text-slate-500">
+            Davanagere, Karnataka
           </div>
+
         </div>
+
       </a>
 
-      <nav class="hidden lg:flex items-center gap-1 text-sm">
-        <a class="nav-pill" href="about.html">About</a>
-        <a class="nav-pill" href="academics.html">Academics</a>
-        <a class="nav-pill" href="facilities.html">Facilities</a>
-        <a class="nav-pill" href="admissions.html">Admissions</a>
-        <a class="nav-pill" href="news-events.html">News & Events</a>
-        <a class="nav-pill" href="faq.html">FAQ</a>
-        <a class="nav-pill" href="contact.html">Contact</a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+
+        <a href="about.html"
+          class="nav-pill">
+
+          About
+
+        </a>
+
+        <a href="academics.html"
+          class="nav-pill">
+
+          Academics
+
+        </a>
+
+        <a href="facilities.html"
+          class="nav-pill">
+
+          Facilities
+
+        </a>
+
+        <a href="admissions.html"
+          class="nav-pill text-amber-600">
+
+          Admissions
+
+        </a>
+
+        <a href="contact.html"
+          class="nav-pill">
+
+          Contact
+
+        </a>
+
       </nav>
 
-      <div class="hidden lg:flex items-center gap-2">
-        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
-          Apply / Enquire
-        </a>
-      </div>
+      <a href="#enquiry"
+        class="hidden lg:inline-flex items-center rounded-2xl btn-primary px-5 py-3 font-bold">
 
-      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
-        <span class="text-base leading-none">☰</span>
-        <span class="menu-label hidden sm:inline">Menu</span>
-      </button>
+        Apply Now
+
+      </a>
+
     </div>
 
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
-      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
-        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
-          Apply / Enquire
-        </a>
-      </div>
-    </div>
   </header>
 
-  <!-- Page Title -->
-  <section class="py-12 border-b border-slate-200">
-    <div class="mx-auto max-w-7xl px-4">
-      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">Admissions 2026–27</h1>
-      <p class="mt-3 text-lg text-slate-700">Enroll your child at Maganuru Basappa Public School.</p>
-    </div>
-  </section>
+  <!-- HERO -->
+  <section class="relative h-[72vh] overflow-hidden">
 
-  <!-- Admission Timeline -->
-  <section class="py-14">
-    <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Admission Timeline</h2>
+    <img
+      src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1800&auto=format&fit=crop"
+      class="absolute inset-0 h-full w-full object-cover scale-105"
+      alt="Admissions" />
 
-      <div class="space-y-4">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="flex items-start gap-4">
-            <div class="shrink-0 rounded-full bg-slate-900 text-white w-10 h-10 flex items-center justify-center font-bold">1</div>
-            <div class="flex-1">
-              <h3 class="font-bold text-lg">Registration Opens</h3>
-              <p class="text-sm text-slate-600 mt-1">April 1 – May 31, 2026</p>
-              <p class="mt-2 text-sm text-slate-700">Submit registration form with required documents. Limited seats available.</p>
-            </div>
-          </div>
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4">
+
+      <div class="max-w-3xl text-white">
+
+        <div
+          class="inline-flex rounded-full border border-white/20
+          bg-white/10 backdrop-blur px-5 py-2 text-sm font-semibold">
+
+          Admissions Open 2026–27
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="flex items-start gap-4">
-            <div class="shrink-0 rounded-full bg-slate-900 text-white w-10 h-10 flex items-center justify-center font-bold">2</div>
-            <div class="flex-1">
-              <h3 class="font-bold text-lg">Entrance Test (If Applicable)</h3>
-              <p class="text-sm text-slate-600 mt-1">June 1–15, 2026</p>
-              <p class="mt-2 text-sm text-slate-700">Classes VI onwards: Simple assessment of existing knowledge & aptitude.</p>
-            </div>
-          </div>
+        <h1
+          class="section-title mt-8 text-5xl sm:text-7xl font-black h-font">
+
+          Begin Your
+          Child’s Journey
+
+        </h1>
+
+        <p
+          class="mt-8 max-w-2xl text-lg leading-relaxed text-white/80">
+
+          Join a school focused on academic excellence,
+          innovation, leadership, values,
+          and holistic development.
+
+        </p>
+
+        <div class="mt-10 flex flex-wrap gap-4">
+
+          <a href="#enquiry"
+            class="btn-primary inline-flex rounded-2xl px-8 py-4 font-bold">
+
+            Apply Now
+
+          </a>
+
+          <a href="#timeline"
+            class="inline-flex rounded-2xl border border-white/20
+            bg-white/10 px-8 py-4 font-bold backdrop-blur">
+
+            Admission Process
+
+          </a>
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="flex items-start gap-4">
-            <div class="shrink-0 rounded-full bg-slate-900 text-white w-10 h-10 flex items-center justify-center font-bold">3</div>
-            <div class="flex-1">
-              <h3 class="font-bold text-lg">Parent Interaction</h3>
-              <p class="text-sm text-slate-600 mt-1">June 16–30, 2026</p>
-              <p class="mt-2 text-sm text-slate-700">One-on-one discussions with parents regarding school values & expectations.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="flex items-start gap-4">
-            <div class="shrink-0 rounded-full bg-slate-900 text-white w-10 h-10 flex items-center justify-center font-bold">4</div>
-            <div class="flex-1">
-              <h3 class="font-bold text-lg">Admission Decision & Enrollment</h3>
-              <p class="text-sm text-slate-600 mt-1">July 1–15, 2026</p>
-              <p class="mt-2 text-sm text-slate-700">Selected candidates enroll, fee submission, and uniform/books distribution.</p>
-            </div>
-          </div>
-        </div>
       </div>
+
     </div>
+
   </section>
 
-  <!-- Admission Process -->
-  <section class="py-14 bg-slate-50">
+  <!-- STATS -->
+  <section class="py-20">
+
     <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">How to Apply</h2>
 
-      <div class="grid gap-6 md:grid-cols-4">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
-          <div class="text-4xl mb-3">📋</div>
-          <h3 class="font-bold mb-2">Step 1</h3>
-          <p class="text-sm text-slate-700">Download & fill the registration form</p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            100%
+          </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Board Results
+          </div>
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
-          <div class="text-4xl mb-3">📁</div>
-          <h3 class="font-bold mb-2">Step 2</h3>
-          <p class="text-sm text-slate-700">Attach required documents (birth cert, report cards, etc.)</p>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            15+
+          </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Years Excellence
+          </div>
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
-          <div class="text-4xl mb-3">🚀</div>
-          <h3 class="font-bold mb-2">Step 3</h3>
-          <p class="text-sm text-slate-700">Submit at school office or online</p>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            2500+
+          </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Students
+          </div>
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 text-center">
-          <div class="text-4xl mb-3">✅</div>
-          <h3 class="font-bold mb-2">Step 4</h3>
-          <p class="text-sm text-slate-700">Attend test & parent discussion (if called)</p>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            100+
+          </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Faculty Members
+          </div>
+
         </div>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- Required Documents -->
-  <section class="py-14">
+  <!-- TIMELINE -->
+  <section id="timeline" class="pb-24">
+
     <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Required Documents</h2>
 
-      <div class="grid gap-6 md:grid-cols-2">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-4">For All Classes</h3>
-          <ul class="space-y-2 text-sm text-slate-700">
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Birth Certificate (attested copy)
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Aadhar Card (child & parents)
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Previous School Transfer Certificate
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Last 2 Years Report Cards
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Parents' Photo ID (Voter ID / Passport)
-            </li>
-          </ul>
+      <div class="max-w-3xl">
+
+        <div
+          class="inline-flex rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold">
+
+          Admission Process
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-4">Additional (If Applicable)</h3>
-          <ul class="space-y-2 text-sm text-slate-700">
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Sports/Talent Certificates
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Proof of Sibling at School
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Medical Reports (if special needs)
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Proof of Address
-            </li>
-            <li class="flex items-center gap-2">
-              <span class="text-green-600">✓</span> Registration Fee Receipt (₹500)
-            </li>
-          </ul>
-        </div>
+        <h2
+          class="section-title mt-6 text-5xl font-black h-font">
+
+          Simple &
+          Transparent Process
+
+        </h2>
+
       </div>
-    </div>
-  </section>
 
-  <!-- Enquiry Form -->
-  <section class="py-14 bg-slate-50 border-y border-slate-200">
-    <div class="mx-auto max-w-2xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-2">Quick Enquiry</h2>
-      <p class="text-slate-700 mb-8">Fill out the form and we'll contact you soon.</p>
+      <div class="mt-16 grid gap-8 lg:grid-cols-4">
 
-      <form class="space-y-4" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <div class="grid gap-4 md:grid-cols-2">
-          <div>
-            <label class="block text-sm font-semibold mb-2">Parent Name *</label>
-            <input type="text" name="parent_name" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="Your name" />
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div
+            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-amber-100 text-2xl font-black text-amber-700">
+
+            1
+
           </div>
-          <div>
-            <label class="block text-sm font-semibold mb-2">Email *</label>
-            <input type="email" name="email" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="your@email.com" />
-          </div>
-        </div>
 
-        <div class="grid gap-4 md:grid-cols-2">
-          <div>
-            <label class="block text-sm font-semibold mb-2">Phone *</label>
-            <input type="tel" name="phone" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="+91 98765 43210" />
-          </div>
-          <div>
-            <label class="block text-sm font-semibold mb-2">Child's Class *</label>
-            <select name="class" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900">
-              <option value="">Select Class</option>
-              <option value="nursery">Nursery</option>
-              <option value="kg">KG</option>
-              <option value="i">Class I</option>
-              <option value="ii">Class II</option>
-              <option value="iii">Class III</option>
-              <option value="iv">Class IV</option>
-              <option value="v">Class V</option>
-              <option value="vi">Class VI</option>
-              <option value="vii">Class VII</option>
-              <option value="viii">Class VIII</option>
-              <option value="ix">Class IX</option>
-              <option value="x">Class X</option>
-            </select>
-          </div>
-        </div>
+          <h3 class="mt-6 text-2xl font-black">
+            Enquiry
+          </h3>
 
-        <div>
-          <label class="block text-sm font-semibold mb-2">Message</label>
-          <textarea name="message" rows="4" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="Any questions or special requirements?"></textarea>
-        </div>
-
-        <button type="submit" class="w-full btn-primary rounded-xl px-6 py-3 font-semibold text-white">
-          Send Enquiry
-        </button>
-      </form>
-    </div>
-  </section>
-
-  <!-- Important Notes -->
-  <section class="py-14">
-    <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Important Notes</h2>
-
-      <div class="rounded-2xl bg-blue-50 border-l-4 border-blue-500 p-6 space-y-3">
-        <p class="text-sm text-slate-700">
-          <strong>•</strong> Limited seats available. Early registration recommended.
-        </p>
-        <p class="text-sm text-slate-700">
-          <strong>•</strong> Admission based on merit, conduct, and alignment with school values.
-        </p>
-        <p class="text-sm text-slate-700">
-          <strong>•</strong> Scholarship programs available for meritorious & economically disadvantaged students.
-        </p>
-        <p class="text-sm text-slate-700">
-          <strong>•</strong> Once admitted, parents must sign school undertaking regarding discipline & dress code.
-        </p>
-        <p class="text-sm text-slate-700">
-          <strong>•</strong> Admission can be cancelled if conduct standards or fee payment is not maintained.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-slate-200/60 bg-transparent">
-    <div class="mx-auto max-w-7xl px-4 py-12">
-      <div class="grid gap-10 lg:grid-cols-3">
-        <div>
-          <div class="font-extrabold text-lg">Contact Us</div>
-          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            #2037, Basava Mantapa,<br>
-            Taralabalu Badavane,<br>
-            Vidyanagara, Davanagere – 577005<br>
-            Karnataka
+          <p class="mt-4 text-slate-600">
+            Submit online enquiry or visit school campus.
           </p>
-          <div class="mt-4 space-y-2 text-sm">
-            <p>
-              <span class="font-semibold text-slate-900">Email:</span>
-              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
-                maganurubasappaschool@gmail.com
-              </a>
-            </p>
-            <p>
-              <span class="font-semibold text-slate-900">Phone:</span>
-              <a href="tel:+919999999999" class="text-slate-700 hover:underline">
-                +91 99999 99999
-              </a>
-            </p>
-          </div>
+
         </div>
 
-        <div>
-          <div class="font-extrabold text-lg">Quick Links</div>
-          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
-            <a class="hover:underline" href="about.html">About</a>
-            <a class="hover:underline" href="academics.html">Academics</a>
-            <a class="hover:underline" href="facilities.html">Facilities</a>
-            <a class="hover:underline" href="admissions.html">Admissions</a>
-            <a class="hover:underline" href="results.html">Results</a>
-            <a class="hover:underline" href="news-events.html">News & Events</a>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div
+            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-amber-100 text-2xl font-black text-amber-700">
+
+            2
+
           </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Application
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Fill application form and attach documents.
+          </p>
+
         </div>
 
-        <div>
-          <div class="font-extrabold text-lg">Office Hours</div>
-          <div class="mt-4 text-sm text-slate-600 space-y-1">
-            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
-            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div
+            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-amber-100 text-2xl font-black text-amber-700">
+
+            3
+
           </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Interaction
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Student and parent interaction session.
+          </p>
+
         </div>
+
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div
+            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-amber-100 text-2xl font-black text-amber-700">
+
+            4
+
+          </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Confirmation
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Admission confirmation and fee payment.
+          </p>
+
+        </div>
+
       </div>
 
-      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
-        <div>
-          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
-        </div>
-        <div>
-          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
-        </div>
-      </div>
     </div>
+
+  </section>
+
+  <!-- REQUIRED DOCUMENTS -->
+  <section class="bg-slate-50 py-24">
+
+    <div class="mx-auto max-w-7xl px-4">
+
+      <div class="max-w-3xl">
+
+        <div
+          class="inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold shadow">
+
+          Documents Required
+
+        </div>
+
+        <h2
+          class="section-title mt-6 text-5xl font-black h-font">
+
+          Admission Checklist
+
+        </h2>
+
+      </div>
+
+      <div class="mt-16 grid gap-8 md:grid-cols-2">
+
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            📄
+          </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Birth Certificate
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Copy of student's birth certificate.
+          </p>
+
+        </div>
+
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🏫
+          </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Previous Marks Card
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Latest report card from previous school.
+          </p>
+
+        </div>
+
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🖼️
+          </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Passport Photos
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Recent passport-size photographs.
+          </p>
+
+        </div>
+
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🆔
+          </div>
+
+          <h3 class="mt-6 text-2xl font-black">
+            Aadhaar Copy
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+            Student and parent Aadhaar photocopies.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FORM -->
+      <div
+        class="card-premium rounded-[40px] p-8 lg:p-10">
+
+        <div>
+
+          <div
+            class="inline-flex rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold">
+
+            Admission Form
+
+          </div>
+
+          <h3
+            class="mt-5 text-4xl font-black">
+
+            Apply Now
+
+          </h3>
+
+          <p class="mt-4 text-slate-600">
+
+            Fill the form below and connect directly on WhatsApp.
+
+          </p>
+
+        </div>
+
+        <div id="admission-container">
+
+          <!-- FORM -->
+          <form
+            id="admission-form"
+            class="mt-8 grid gap-5">
+
+            <!-- ROW -->
+            <div class="grid gap-5 md:grid-cols-2">
+
+              <!-- Student Name -->
+              <label class="grid gap-2">
+
+                <span class="text-sm font-bold text-slate-700">
+
+                  Student Name
+
+                </span>
+
+                <input
+                  required
+                  name="studentName"
+                  type="text"
+                  class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100"
+                  placeholder="Enter student name" />
+
+              </label>
+
+              <!-- Parent Name -->
+              <label class="grid gap-2">
+
+                <span class="text-sm font-bold text-slate-700">
+
+                  Parent Name
+
+                </span>
+
+                <input
+                  required
+                  name="parentName"
+                  type="text"
+                  class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100"
+                  placeholder="Enter parent name" />
+
+              </label>
+
+            </div>
+
+            <!-- ROW -->
+            <div class="grid gap-5 md:grid-cols-2">
+
+              <!-- Phone -->
+              <label class="grid gap-2">
+
+                <span class="text-sm font-bold text-slate-700">
+
+                  Mobile Number
+
+                </span>
+
+                <input
+                  required
+                  name="phone"
+                  type="tel"
+                  pattern="^[6-9][0-9]{9}$"
+                  title="Please enter valid 10-digit Indian mobile number"
+                  class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100"
+                  placeholder="10-digit mobile number" />
+
+              </label>
+
+              <!-- Class -->
+              <label class="grid gap-2">
+
+                <span class="text-sm font-bold text-slate-700">
+
+                  Class Applying For
+
+                </span>
+
+                <select
+                  required
+                  name="class"
+                  class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100">
+
+                  <option value="" disabled selected>
+
+                    Select Class
+
+                  </option>
+
+                  <option>Nursery</option>
+                  <option>LKG</option>
+                  <option>UKG</option>
+                  <option>Class 1</option>
+                  <option>Class 2</option>
+                  <option>Class 3</option>
+                  <option>Class 4</option>
+                  <option>Class 5</option>
+                  <option>Class 6</option>
+                  <option>Class 7</option>
+                  <option>Class 8</option>
+                  <option>Class 9</option>
+                  <option>Class 10</option>
+
+                </select>
+
+              </label>
+
+            </div>
+
+            <!-- ROW -->
+            <div class="grid gap-5 md:grid-cols-2">
+
+              <!-- Curriculum -->
+              <label class="grid gap-2">
+
+                <span class="text-sm font-bold text-slate-700">
+
+                  Curriculum
+
+                </span>
+
+                <select
+                  required
+                  name="curriculum"
+                  class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100">
+
+                  <option value="" disabled selected>
+
+                    Select Curriculum
+
+                  </option>
+
+                  <option>CBSE</option>
+                  <option>State Board</option>
+
+                </select>
+
+              </label>
+
+              <!-- Visit Date -->
+              <label class="grid gap-2">
+
+                <span class="text-sm font-bold text-slate-700">
+
+                  Preferred Visit Date
+
+                </span>
+
+                <input
+                  required
+                  name="date"
+                  type="date"
+                  class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100" />
+
+              </label>
+
+            </div>
+
+            <!-- MESSAGE -->
+            <label class="grid gap-2">
+
+              <span class="text-sm font-bold text-slate-700">
+
+                Message
+
+              </span>
+
+              <textarea
+                name="message"
+                rows="5"
+                class="w-full rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-900 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-100"
+                placeholder="Tell us more about your enquiry"></textarea>
+
+            </label>
+
+            <!-- BUTTON -->
+            <button
+              class="btn-primary mt-3 inline-flex items-center justify-center gap-2 rounded-2xl px-8 py-5 text-lg font-black shadow-lg transition hover:scale-[1.02]">
+
+              Submit Enquiry
+
+            </button>
+
+          </form>
+
+          <!-- SUCCESS -->
+          <div
+            id="admission-success"
+            class="hidden py-14 text-center">
+
+            <div class="text-6xl">
+              ✅
+            </div>
+
+            <h3
+              class="mt-5 text-3xl font-black text-green-700">
+
+              Enquiry Submitted Successfully!
+
+            </h3>
+
+            <p class="mt-4 text-slate-600">
+
+              Our admissions coordinator will contact you shortly.
+
+            </p>
+
+            <button
+              id="apply-again"
+              class="btn-primary mt-8 rounded-2xl px-8 py-4 font-black">
+
+              Submit Another Enquiry
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WHATSAPP SCRIPT -->
+<script>
+
+document.getElementById("admission-form")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const studentName =
+    this.querySelector('[name="studentName"]').value;
+
+  const parentName =
+    this.querySelector('[name="parentName"]').value;
+
+  const phone =
+    this.querySelector('[name="phone"]').value;
+
+  const studentClass =
+    this.querySelector('[name="class"]').value;
+
+  const curriculum =
+    this.querySelector('[name="curriculum"]').value;
+
+  const date =
+    this.querySelector('[name="date"]').value;
+
+  const message =
+    this.querySelector('[name="message"]').value;
+
+  // SCHOOL WHATSAPP NUMBER
+  const whatsappNumber = "917892146740";
+
+  const text =
+`🎓 New Admission Enquiry
+
+👨‍🎓 Student Name: ${studentName}
+
+👨‍👩‍👦 Parent Name: ${parentName}
+
+📞 Mobile Number: ${phone}
+
+🏫 Class Applying For: ${studentClass}
+
+📘 Curriculum: ${curriculum}
+
+📅 Preferred Visit Date: ${date}
+
+📝 Message:
+${message || "Not provided"}`;
+
+  const url =
+    "https://wa.me/" +
+    whatsappNumber +
+    "?text=" +
+    encodeURIComponent(text);
+
+  window.open(url, "_blank");
+
+  // HIDE FORM
+  document
+    .getElementById("admission-form")
+    .classList.add("hidden");
+
+  // SHOW SUCCESS
+  document
+    .getElementById("admission-success")
+    .classList.remove("hidden");
+
+});
+
+// BOOK AGAIN BUTTON
+document.getElementById("apply-again")
+.addEventListener("click", function() {
+
+  document
+    .getElementById("admission-form")
+    .reset();
+
+  document
+    .getElementById("admission-form")
+    .classList.remove("hidden");
+
+  document
+    .getElementById("admission-success")
+    .classList.add("hidden");
+
+});
+
+</script>
+
+
+
+  <!-- IMPORTANT NOTES -->
+  <section class="pb-24">
+
+    <div class="mx-auto max-w-4xl px-4">
+
+      <div class="card-premium rounded-[32px] p-8">
+
+        <div class="flex items-start gap-5">
+
+          <div class="text-5xl">
+            📌
+          </div>
+
+          <div>
+
+            <h3 class="text-3xl font-black">
+              Important Notes
+            </h3>
+
+            <ul class="mt-6 space-y-4 text-slate-600">
+
+              <li>
+                ✓ Admission is subject to seat availability.
+              </li>
+
+              <li>
+                ✓ Incomplete forms will not be processed.
+              </li>
+
+              <li>
+                ✓ School reserves the right of admission.
+              </li>
+
+              <li>
+                ✓ Original documents must be produced during verification.
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section
+    class="relative overflow-hidden bg-[#07111f] py-24 text-white">
+
+    <div class="absolute inset-0 opacity-20">
+
+      <img
+        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1800&auto=format&fit=crop"
+        class="h-full w-full object-cover"
+        alt="" />
+
+    </div>
+
+    <div class="relative z-10 mx-auto max-w-5xl px-4 text-center">
+
+      <div
+        class="inline-flex rounded-full bg-white/10 px-5 py-2 text-sm backdrop-blur">
+
+        Admissions Open
+
+      </div>
+
+      <h2
+        class="section-title mt-7 text-5xl font-black h-font">
+
+        Ready To Join
+        MBPS?
+
+      </h2>
+
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-white/70">
+
+        Give your child an environment focused on
+        excellence, innovation, leadership,
+        and future-ready learning.
+
+      </p>
+
+      <div class="mt-10 flex justify-center gap-4 flex-wrap">
+
+        <a href="#enquiry"
+          class="rounded-2xl bg-white px-8 py-4 font-black text-slate-900 transition hover:scale-105">
+
+          Apply Now
+
+        </a>
+
+        <a href="contact.html"
+          class="rounded-2xl border border-white/20 bg-white/10 px-8 py-4 font-bold backdrop-blur hover:bg-white/20">
+
+          Contact Us
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#050c18] text-white">
+
+    <div class="mx-auto max-w-7xl px-4 py-20">
+
+      <div class="grid gap-12 lg:grid-cols-3">
+
+        <div>
+
+          <div class="text-2xl font-black">
+            Maganuru Basappa
+            Public School
+          </div>
+
+          <p class="mt-5 leading-relaxed text-white/70">
+
+            Empowering students with academic excellence,
+            innovation, leadership, and strong values.
+
+          </p>
+
+        </div>
+
+        <div>
+
+          <div class="text-xl font-black">
+            Quick Links
+          </div>
+
+          <div class="mt-5 grid gap-3 text-white/70">
+
+            <a href="about.html"
+              class="hover:text-white">
+              About
+            </a>
+
+            <a href="academics.html"
+              class="hover:text-white">
+              Academics
+            </a>
+
+            <a href="facilities.html"
+              class="hover:text-white">
+              Facilities
+            </a>
+
+            <a href="contact.html"
+              class="hover:text-white">
+              Contact
+            </a>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div class="text-xl font-black">
+            Contact
+          </div>
+
+          <div class="mt-5 space-y-3 text-white/70">
+
+            <div>
+              Taralabalu Badavane,
+              Davanagere
+            </div>
+
+            <div>
+              +91 99999 99999
+            </div>
+
+            <div>
+              school@gmail.com
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div
+        class="mt-16 border-t border-white/10 pt-8 text-sm text-white/50">
+
+        © 2026 Maganuru Basappa Public School.
+        All rights reserved.
+
+      </div>
+
+    </div>
+
   </footer>
 
-  <!-- WhatsApp Button -->
-  <a href="https://wa.me/919999999999?text=Hi,%20I%20have%20an%20enquiry%20about%20admissions" target="_blank" rel="noopener"
-    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
-    title="Chat on WhatsApp">
-    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
-    </svg>
+  <!-- WHATSAPP -->
+  <a href="#"
+    class="fixed bottom-6 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-green-500 shadow-2xl transition hover:scale-110">
+
+    <i data-lucide="message-circle"
+      class="h-8 w-8 text-white"></i>
+
   </a>
 
-  <script src="assets/js/shared.js"></script>
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    lucide.createIcons();
+
+  </script>
+
 </body>
 
 </html>

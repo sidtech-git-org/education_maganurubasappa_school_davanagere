@@ -2,21 +2,63 @@
 <html lang="en">
 
 <head>
+
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Academics & Curriculum — Maganuru Basappa Public School</title>
-  <meta name="description" content="CBSE curriculum, class structure, and fee details at Maganuru Basappa Public School." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1" />
 
+  <title>
+    Academics — Maganuru Basappa Public School
+  </title>
+
+  <meta name="description"
+    content="Explore CBSE & State Board academics, curriculum, teaching methodology, activities, and fee structure." />
+
+  <!-- Fonts -->
+  <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    .global-bg {
-      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+
+    :root {
+      --brand-navy: #07111f;
+      --brand-navy-2: #0f2747;
+      --brand-gold: #c8a24a;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    .h-font {
+      font-family: 'Fraunces', serif;
+    }
+
+    .section-title {
+      letter-spacing: -0.03em;
+      line-height: 1;
     }
 
     .global-bg::before {
@@ -24,389 +66,856 @@
       position: fixed;
       inset: 0;
       z-index: -10;
+
       background:
-        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
-        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
-        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
-        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
-      pointer-events: none;
+        radial-gradient(circle at top left,
+          rgba(15, 39, 71, 0.12),
+          transparent 40%),
+
+        radial-gradient(circle at bottom right,
+          rgba(200, 162, 74, 0.08),
+          transparent 35%);
     }
+
+    .btn-primary {
+      background:
+        linear-gradient(135deg,
+          var(--brand-gold),
+          #e4c878);
+
+      color: #07111f;
+      transition: all .35s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow:
+        0 15px 30px rgba(200,162,74,0.25);
+    }
+
+    .nav-pill {
+      position: relative;
+      padding: 10px 16px;
+      border-radius: 999px;
+      transition: all .3s ease;
+    }
+
+    .nav-pill:hover {
+      background: rgba(15,23,42,0.05);
+    }
+
+    .nav-pill::after {
+      content: '';
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 5px;
+      height: 2px;
+      background: var(--brand-gold);
+      transform: scaleX(0);
+      transition: transform .3s ease;
+    }
+
+    .nav-pill:hover::after {
+      transform: scaleX(1);
+    }
+
+    .card-premium {
+      background: rgba(255,255,255,0.75);
+      backdrop-filter: blur(14px);
+
+      border: 1px solid rgba(255,255,255,0.3);
+
+      box-shadow:
+        0 10px 30px rgba(2,6,23,0.08),
+        0 2px 10px rgba(2,6,23,0.05);
+
+      transition: all .4s ease;
+    }
+
+    .card-premium:hover {
+      transform: translateY(-8px);
+
+      box-shadow:
+        0 25px 60px rgba(2,6,23,0.16);
+    }
+
+    .hero-overlay {
+      background:
+        linear-gradient(to right,
+          rgba(0,0,0,0.75),
+          rgba(0,0,0,0.4),
+          rgba(0,0,0,0.2));
+    }
+
+    .board-btn {
+      background: white;
+      border: 1px solid rgb(226 232 240);
+      transition: all .3s ease;
+    }
+
+    .board-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .active-board {
+      background:
+        linear-gradient(135deg,
+          var(--brand-gold),
+          #e4c878);
+
+      color: #07111f;
+
+      border-color: transparent;
+
+      box-shadow:
+        0 15px 35px rgba(200,162,74,0.2);
+    }
+
   </style>
+
 </head>
 
-<body class="text-slate-900 bg-white global-bg">
+<body class="global-bg">
 
-  <!-- Top CTA Bar -->
-  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
-    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+  <!-- TOP BAR -->
+  <div class="sticky top-0 z-50 text-white"
+    style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col sm:flex-row gap-2 items-center justify-between">
+
       <div class="text-sm">
-        <span class="font-semibold">Admissions Open</span>
-        <span class="opacity-90">• Academic Year 2026–27</span>
+        Admissions Open • Academic Year 2026–27
       </div>
-      <div class="flex gap-2">
-        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+
+      <div class="flex gap-3">
+
+        <a href="#"
+          class="rounded-lg bg-white/10 px-4 py-2 text-sm hover:bg-white/20 transition">
+
           Mandatory Disclosure
+
         </a>
-        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+
+        <a href="#"
+          class="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 transition">
+
           Download Brochure
+
         </a>
+
       </div>
+
     </div>
+
   </div>
 
-  <!-- Header / Navbar -->
-  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
-    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
-      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
-        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
-        <div class="min-w-0 flex flex-col">
-          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
-            Maganuru Basappa Public School
+  <!-- NAVBAR -->
+  <header class="sticky top-12 z-40 border-b border-white/10 bg-white/70 backdrop-blur-2xl">
+
+    <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+
+      <a href="index.html"
+        class="flex items-center gap-4">
+
+        <img
+          src="assets/img/images.jpg"
+          class="h-14 w-14 rounded-2xl object-contain shadow-lg"
+          alt="Logo" />
+
+        <div>
+
+          <div class="font-black text-lg leading-tight">
+            Maganuru Basappa
+            Public School
           </div>
-          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
-            Taralabalu Badavane, Davanagere
+
+          <div class="text-xs text-slate-500">
+            Davanagere, Karnataka
           </div>
+
         </div>
+
       </a>
 
-      <nav class="hidden lg:flex items-center gap-1 text-sm">
-        <a class="nav-pill" href="about.html">About</a>
-        <a class="nav-pill" href="academics.html">Academics</a>
-        <a class="nav-pill" href="facilities.html">Facilities</a>
-        <a class="nav-pill" href="admissions.html">Admissions</a>
-        <a class="nav-pill" href="news-events.html">News & Events</a>
-        <a class="nav-pill" href="faq.html">FAQ</a>
-        <a class="nav-pill" href="contact.html">Contact</a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+
+        <a href="about.html"
+          class="nav-pill">
+
+          About
+
+        </a>
+
+        <a href="academics.html"
+          class="nav-pill text-amber-600">
+
+          Academics
+
+        </a>
+
+        <a href="facilities.html"
+          class="nav-pill">
+
+          Facilities
+
+        </a>
+
+        <a href="admissions.html"
+          class="nav-pill">
+
+          Admissions
+
+        </a>
+
+        <a href="contact.html"
+          class="nav-pill">
+
+          Contact
+
+        </a>
+
       </nav>
 
-      <div class="hidden lg:flex items-center gap-2">
-        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
-          Apply / Enquire
-        </a>
-      </div>
+      <a href="admissions.html"
+        class="hidden lg:inline-flex items-center rounded-2xl btn-primary px-5 py-3 font-bold">
 
-      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
-        <span class="text-base leading-none">☰</span>
-        <span class="menu-label hidden sm:inline">Menu</span>
-      </button>
+        Apply Now
+
+      </a>
+
     </div>
 
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
-      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
-        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
-          Apply / Enquire
-        </a>
-      </div>
-    </div>
   </header>
 
-  <!-- Page Title -->
-  <section class="py-12 border-b border-slate-200">
-    <div class="mx-auto max-w-7xl px-4">
-      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">Academics</h1>
-      <p class="mt-3 text-lg text-slate-700">CBSE curriculum, class structure, and learning approach.</p>
-    </div>
-  </section>
+  <!-- HERO -->
+  <section class="relative h-[70vh] overflow-hidden">
 
-  <!-- Curriculum Overview -->
-  <section class="py-14">
-    <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Our CBSE Curriculum</h2>
-      <p class="text-slate-700 mb-6">
-        We follow the <strong>Central Board of Secondary Education (CBSE)</strong> curriculum, which emphasizes holistic development alongside academic excellence. Our approach balances:
-      </p>
+    <img
+      src="assets/img/schoolbuilding.webp"
+      class="absolute inset-0 h-full w-full object-cover scale-105"
+      alt="Academics" />
 
-      <div class="grid gap-4 md:grid-cols-2">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-3">Core Subjects</h3>
-          <ul class="space-y-2 text-sm text-slate-700">
-            <li>✓ English & Regional Language</li>
-            <li>✓ Mathematics</li>
-            <li>✓ Science (Physics, Chemistry, Biology)</li>
-            <li>✓ Social Studies & History</li>
-          </ul>
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4">
+
+      <div class="max-w-3xl text-white"
+        data-aos="fade-up">
+
+        <div
+          class="inline-flex rounded-full border border-white/20 bg-white/10 backdrop-blur px-5 py-2 text-sm">
+
+          Academic Excellence
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-3">Skill Development</h3>
-          <ul class="space-y-2 text-sm text-slate-700">
-            <li>✓ Life Skills & Critical Thinking</li>
-            <li>✓ Digital Literacy</li>
-            <li>✓ Physical Education & Sports</li>
-            <li>✓ Art, Music & Culture</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+        <h1
+          class="section-title mt-7 text-5xl sm:text-7xl font-black h-font">
 
-  <!-- Class Structure -->
-  <section class="py-14 bg-slate-50">
-    <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Class Structure</h2>
+          Learning Beyond
+          The Classroom
 
-      <div class="space-y-6">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg flex items-center gap-2">
-            <span class="text-2xl">🌱</span> Pre-Primary (Nursery to KG)
-          </h3>
-          <p class="mt-3 text-slate-700">
-            Play-based learning focused on social skills, language development, and basic numeracy. Emphasis on fostering curiosity and confidence in young learners.
-          </p>
-        </div>
+        </h1>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg flex items-center gap-2">
-            <span class="text-2xl">📚</span> Primary (Classes I–V)
-          </h3>
-          <p class="mt-3 text-slate-700">
-            Foundation subjects with interactive teaching methods. Regular assessments, group activities, and personalized attention to build strong fundamentals in English, Mathematics, and Science.
-          </p>
-        </div>
+        <p class="mt-7 max-w-2xl text-lg leading-relaxed text-white/80">
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg flex items-center gap-2">
-            <span class="text-2xl">🎓</span> Upper Primary (Classes VI–VIII)
-          </h3>
-          <p class="mt-3 text-slate-700">
-            CBSE-based curriculum with subject specialization. Practical labs, project work, and competitive exam preparation (Board exams, scholarships, etc.).
-          </p>
-        </div>
+          Empowering students through CBSE & State Board
+          curriculum, innovation, values, leadership,
+          and holistic development.
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg flex items-center gap-2">
-            <span class="text-2xl">🏆</span> High School (Classes IX–X)
-          </h3>
-          <p class="mt-3 text-slate-700">
-            Intensive CBSE preparation with focus on board exams. Advanced lab work, career guidance, and holistic development through sports & cultural activities.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Teaching Methodology -->
-  <section class="py-14">
-    <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Teaching Methodology</h2>
-
-      <div class="grid gap-5 md:grid-cols-3">
-        <div class="rounded-2xl bg-blue-50 border border-blue-100 p-6">
-          <div class="text-4xl mb-3">🎯</div>
-          <h3 class="font-bold text-lg mb-2">Student-Centric</h3>
-          <p class="text-sm text-slate-700">
-            Teachers use interactive methods, discussions, and real-world examples to make learning engaging and meaningful.
-          </p>
-        </div>
-
-        <div class="rounded-2xl bg-green-50 border border-green-100 p-6">
-          <div class="text-4xl mb-3">🔬</div>
-          <h3 class="font-bold text-lg mb-2">Practical Learning</h3>
-          <p class="text-sm text-slate-700">
-            Science labs, mathematics activities, and project-based work help students understand concepts deeply.
-          </p>
-        </div>
-
-        <div class="rounded-2xl bg-amber-50 border border-amber-100 p-6">
-          <div class="text-4xl mb-3">💪</div>
-          <h3 class="font-bold text-lg mb-2">Support & Guidance</h3>
-          <p class="text-sm text-slate-700">
-            Regular assessments, personalized feedback, and extra coaching ensure every student succeeds at their own pace.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Fee Structure -->
-  <section class="py-14 bg-slate-50 border-y border-slate-200">
-    <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Fee Structure (Academic Year 2026–27)</h2>
-
-      <div class="overflow-x-auto">
-        <table class="w-full text-sm border-collapse">
-          <thead>
-            <tr class="bg-slate-900 text-white">
-              <th class="border border-slate-700 px-4 py-3 text-left">Class</th>
-              <th class="border border-slate-700 px-4 py-3 text-left">Monthly Fee</th>
-              <th class="border border-slate-700 px-4 py-3 text-left">Annual Fee</th>
-              <th class="border border-slate-700 px-4 py-3 text-left">Includes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="bg-white hover:bg-slate-50">
-              <td class="border border-slate-200 px-4 py-3 font-semibold">Nursery – KG</td>
-              <td class="border border-slate-200 px-4 py-3">₹3,500</td>
-              <td class="border border-slate-200 px-4 py-3">₹42,000</td>
-              <td class="border border-slate-200 px-4 py-3 text-xs">Tuition, transport, meals</td>
-            </tr>
-            <tr class="bg-slate-50">
-              <td class="border border-slate-200 px-4 py-3 font-semibold">Classes I–V</td>
-              <td class="border border-slate-200 px-4 py-3">₹4,500</td>
-              <td class="border border-slate-200 px-4 py-3">₹54,000</td>
-              <td class="border border-slate-200 px-4 py-3 text-xs">Tuition, labs, transport, meals</td>
-            </tr>
-            <tr class="bg-white hover:bg-slate-50">
-              <td class="border border-slate-200 px-4 py-3 font-semibold">Classes VI–VIII</td>
-              <td class="border border-slate-200 px-4 py-3">₹5,500</td>
-              <td class="border border-slate-200 px-4 py-3">₹66,000</td>
-              <td class="border border-slate-200 px-4 py-3 text-xs">Tuition, labs, sports, transport, meals</td>
-            </tr>
-            <tr class="bg-slate-50">
-              <td class="border border-slate-200 px-4 py-3 font-semibold">Classes IX–X</td>
-              <td class="border border-slate-200 px-4 py-3">₹6,500</td>
-              <td class="border border-slate-200 px-4 py-3">₹78,000</td>
-              <td class="border border-slate-200 px-4 py-3 text-xs">Tuition, advanced labs, coaching, transport, meals</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="mt-8 p-6 bg-blue-50 border-l-4 border-blue-500 rounded">
-        <p class="text-sm text-slate-700">
-          <strong>Note:</strong> Scholarships available for meritorious and economically-disadvantaged students. Registration fee: ₹5,000 (one-time). Books & uniforms billed separately. Payment plans available. Contact office for details.
         </p>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- Extra Activities -->
-  <section class="py-14">
+  <!-- TOGGLE -->
+  <section class="py-16">
+
     <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Co-Curricular Activities</h2>
-      <p class="text-slate-700 mb-6">
-        Beyond academics, we offer diverse programs to develop well-rounded individuals:
-      </p>
 
-      <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="text-3xl mb-2">⚽</div>
-          <h3 class="font-bold">Sports</h3>
-          <p class="text-sm text-slate-600 mt-2">Cricket, football, badminton, athletics, table tennis, chess</p>
+      <div class="flex justify-center gap-5">
+
+        <button
+          id="cbseBtn"
+          onclick="showBoard('cbse')"
+          class="board-btn active-board rounded-2xl px-8 py-4 font-bold">
+
+          CBSE Curriculum
+
+        </button>
+
+        <button
+          id="stateBtn"
+          onclick="showBoard('state')"
+          class="board-btn rounded-2xl px-8 py-4 font-bold">
+
+          State Board
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CBSE ================= -->
+
+  <div id="cbseContent">
+
+    <!-- CURRICULUM -->
+    <section class="pb-24">
+
+      <div class="mx-auto max-w-7xl px-4">
+
+        <div class="max-w-3xl">
+
+          <div
+            class="inline-flex rounded-full bg-slate-100 px-4 py-2 text-lg font-semibold">
+
+            CBSE Curriculum
+
+          </div>
+
+          <h2
+            class="section-title mt-6 text-5xl font-black h-font">
+
+            National Level
+            Academic Excellence
+
+          </h2>
+
+          <p class="mt-6 text-lg leading-relaxed text-slate-700">
+
+            Our CBSE curriculum focuses on
+            conceptual learning, STEM education,
+            coding, innovation, communication,
+            and competitive readiness.
+
+          </p>
+
         </div>
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="text-3xl mb-2">🎨</div>
-          <h3 class="font-bold">Arts & Culture</h3>
-          <p class="text-sm text-slate-600 mt-2">Drawing, painting, music, dance, drama, cultural programs</p>
+
+        
+
+        <div class="mt-14 grid gap-8 md:grid-cols-2">
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <i data-lucide="book-open"
+              class="h-12 w-12 text-amber-500"></i>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Core Subjects
+            </h3>
+
+            <ul class="mt-6 space-y-4 text-slate-1200">
+
+              <li>✓ Mathematics</li>
+              <li>✓ Science & STEM</li>
+              <li>✓ English Communication</li>
+              <li>✓ Social Science</li>
+
+            </ul>
+
+          </div>
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <i data-lucide="cpu"
+              class="h-12 w-12 text-amber-500"></i>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Future Skills
+            </h3>
+
+            <ul class="mt-6 space-y-4 text-slate-600">
+
+              <li>✓ Coding & AI Basics</li>
+              <li>✓ Olympiad Preparation</li>
+              <li>✓ Public Speaking</li>
+              <li>✓ Leadership Skills</li>
+
+            </ul>
+
+          </div>
+
         </div>
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="text-3xl mb-2">🔬</div>
-          <h3 class="font-bold">Science Club</h3>
-          <p class="text-sm text-slate-600 mt-2">Experiments, projects, STEM activities, science exhibitions</p>
-        </div>
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="text-3xl mb-2">📖</div>
-          <h3 class="font-bold">Literary Club</h3>
-          <p class="text-sm text-slate-600 mt-2">Storytelling, debate, public speaking, essay writing</p>
-        </div>
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="text-3xl mb-2">🌍</div>
-          <h3 class="font-bold">Environment Club</h3>
-          <p class="text-sm text-slate-600 mt-2">Green initiatives, tree planting, waste management</p>
-        </div>
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <div class="text-3xl mb-2">🎯</div>
-          <h3 class="font-bold">Leadership</h3>
-          <p class="text-sm text-slate-600 mt-2">Student council, house captains, social responsibility</p>
+
+      </div>
+
+    </section>
+
+    <!-- CLASS STRUCTURE -->
+    <section class="pb-24">
+
+      <div class="mx-auto max-w-7xl px-4">
+
+        <h2
+          class="section-title text-5xl font-black h-font">
+
+          Class Structure
+
+        </h2>
+
+        <div class="mt-14 space-y-8">
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <div class="flex gap-6">
+
+              <div class="text-5xl">
+                🌱
+              </div>
+
+              <div>
+
+                <h3 class="text-3xl font-black">
+                  Pre-Primary (Nursery to UKG)
+                </h3>
+
+                <p class="mt-4 text-lg text-slate-600">
+                  Play-based learning with creativity,
+                  confidence building, and foundational development.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <div class="flex gap-6">
+
+              <div class="text-5xl">
+                📚
+              </div>
+
+              <div>
+
+                <h3 class="text-3xl font-black">
+                  Primary (Classes 1–5th)
+                </h3>
+
+                <p class="mt-4 text-lg text-slate-600">
+                  Interactive teaching methods with
+                  strong focus on academic fundamentals.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-premium rounded-[32px] p-8">
+
+            <div class="flex gap-6">
+
+              <div class="text-5xl">
+                📚
+              </div>
+
+              <div>
+
+                <h3 class="text-3xl font-black">
+                  Higher Primary (Classes 6–10th)
+                </h3>
+
+                <p class="mt-4 text-lg text-slate-600">
+                  Interactive teaching methods with
+                  strong focus on academic fundamentals.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
+
+  <!-- ================= STATE BOARD ================= -->
+
+  <div id="stateContent" class="hidden">
+
+    <section class="pb-24">
+
+      <div class="mx-auto max-w-7xl px-4">
+
+        <div class="max-w-3xl">
+
+          <div
+            class="inline-flex rounded-full bg-slate-100 px-4 py-2 text-lg font-bold">
+
+            Karnataka State Board
+
+          </div>
+
+          <h2
+            class="section-title mt-6 text-5xl font-black h-font">
+
+            Strong Foundations
+            For Student Success
+
+          </h2>
+
+          <p class="mt-6 text-lg leading-relaxed text-slate-700">
+
+            Our State Board curriculum emphasizes
+            conceptual clarity, discipline,
+            language proficiency, and balanced learning.
+
+          </p>
+
+        </div>
+
+        <div class="mt-14 grid gap-8 md:grid-cols-2">
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <i data-lucide="school"
+              class="h-12 w-12 text-amber-500"></i>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Foundational Learning
+            </h3>
+
+            <p class="mt-6 text-slate-600 leading-relaxed">
+
+              Strong focus on literacy,
+              numeracy, regional language,
+              and conceptual understanding.
+
+            </p>
+
+          </div>
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <i data-lucide="heart-handshake"
+              class="h-12 w-12 text-amber-500"></i>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Holistic Development
+            </h3>
+
+            <p class="mt-6 text-slate-600 leading-relaxed">
+
+              Balanced focus on academics,
+              values, discipline, sports,
+              and co-curricular growth.
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+        <!-- CLASS STRUCTURE -->
+    <section class="pb-24">
+
+      <div class="mx-auto max-w-7xl px-4">
+
+        <h2
+          class="section-title text-5xl font-black h-font">
+
+          Class Structure
+
+        </h2>
+
+        <div class="mt-14 space-y-8">
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <div class="flex gap-6">
+
+              <div class="text-5xl">
+                🌱
+              </div>
+
+              <div>
+
+                <h3 class="text-3xl font-black">
+                  Pre-Primary (Nursery to UKG)
+                </h3>
+
+                <p class="mt-4 text-lg text-slate-600">
+                  Play-based learning with creativity,
+                  confidence building, and foundational development.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="card-premium rounded-[32px] p-8">
+
+            <div class="flex gap-6">
+
+              <div class="text-5xl">
+                📚
+              </div>
+
+              <div>
+
+                <h3 class="text-3xl font-black">
+                  Primary (Classes 1–5th)
+                </h3>
+
+                <p class="mt-4 text-lg text-slate-600">
+                  Interactive teaching methods with
+                  strong focus on academic fundamentals.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-premium rounded-[32px] p-8">
+
+            <div class="flex gap-6">
+
+              <div class="text-5xl">
+                📚
+              </div>
+
+              <div>
+
+                <h3 class="text-3xl font-black">
+                  Higher Primary (Classes 6–10th)
+                </h3>
+
+                <p class="mt-4 text-lg text-slate-600">
+                  Interactive teaching methods with
+                  strong focus on academic fundamentals.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  </div>
 
   <!-- CTA -->
-  <section class="py-12">
-    <div class="mx-auto max-w-7xl px-4 text-center">
-      <h2 class="text-2xl font-extrabold">Ready to Enroll?</h2>
-      <p class="mt-2 text-slate-700">Start your child's journey with us.</p>
-      <div class="mt-6 flex gap-3 justify-center flex-wrap">
-        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold">
-          Apply Now
-        </a>
-        <a href="contact.html" class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold border border-slate-900 text-slate-900 hover:bg-slate-50">
-          Ask Us
-        </a>
-      </div>
+  <section
+    class="relative overflow-hidden bg-[#07111f] py-24 text-white">
+
+    <div class="absolute inset-0 opacity-20">
+
+      <img
+        src="assets/img/schoolbuilding.webp"
+        class="h-full w-full object-cover"
+        alt="" />
+
     </div>
+
+    <div class="relative z-10 mx-auto max-w-5xl px-4 text-center">
+
+      <div
+        class="inline-flex rounded-full bg-white/10 px-5 py-2 text-sm backdrop-blur">
+
+        Admissions Open
+
+      </div>
+
+      <h2
+        class="section-title mt-7 text-5xl font-black h-font">
+
+        Ready To Begin
+        Your Academic Journey?
+
+      </h2>
+
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-white/70">
+
+        Join a school focused on academic excellence,
+        innovation, discipline, and holistic development.
+
+      </p>
+
+      <div class="mt-10 flex justify-center gap-4 flex-wrap">
+
+        <a href="admissions.html"
+          class="rounded-2xl bg-white px-8 py-4 font-black text-slate-900 transition hover:scale-105">
+
+          Apply Now
+
+        </a>
+
+        <a href="contact.html"
+          class="rounded-2xl border border-white/20 bg-white/10 px-8 py-4 font-bold backdrop-blur hover:bg-white/20">
+
+          Contact Us
+
+        </a>
+
+      </div>
+
+    </div>
+
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-200/60 bg-transparent">
-    <div class="mx-auto max-w-7xl px-4 py-12">
-      <div class="grid gap-10 lg:grid-cols-3">
+  <!-- FOOTER -->
+  <footer class="bg-[#050c18] text-white">
+
+    <div class="mx-auto max-w-7xl px-4 py-20">
+
+      <div class="grid gap-12 lg:grid-cols-3">
+
         <div>
-          <div class="font-extrabold text-lg">Contact Us</div>
-          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            #2037, Basava Mantapa,<br>
-            Taralabalu Badavane,<br>
-            Vidyanagara, Davanagere – 577005<br>
-            Karnataka
+
+          <div class="text-2xl font-black">
+            Maganuru Basappa
+            Public School
+          </div>
+
+          <p class="mt-5 leading-relaxed text-white/70">
+
+            Empowering students with academic excellence,
+            innovation, leadership, and strong values.
+
           </p>
-          <div class="mt-4 space-y-2 text-sm">
-            <p>
-              <span class="font-semibold text-slate-900">Email:</span>
-              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
-                maganurubasappaschool@gmail.com
-              </a>
-            </p>
-            <p>
-              <span class="font-semibold text-slate-900">Phone:</span>
-              <a href="tel:+919999999999" class="text-slate-700 hover:underline">
-                +91 99999 99999
-              </a>
-            </p>
-          </div>
+
         </div>
 
         <div>
-          <div class="font-extrabold text-lg">Quick Links</div>
-          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
-            <a class="hover:underline" href="about.html">About</a>
-            <a class="hover:underline" href="academics.html">Academics</a>
-            <a class="hover:underline" href="facilities.html">Facilities</a>
-            <a class="hover:underline" href="admissions.html">Admissions</a>
-            <a class="hover:underline" href="results.html">Results</a>
-            <a class="hover:underline" href="news-events.html">News & Events</a>
+
+          <div class="text-xl font-black">
+            Quick Links
           </div>
+
+          <div class="mt-5 grid gap-3 text-white/70">
+
+            <a href="about.html"
+              class="hover:text-white">
+              About
+            </a>
+
+            <a href="academics.html"
+              class="hover:text-white">
+              Academics
+            </a>
+
+            <a href="facilities.html"
+              class="hover:text-white">
+              Facilities
+            </a>
+
+            <a href="contact.html"
+              class="hover:text-white">
+              Contact
+            </a>
+
+          </div>
+
         </div>
 
         <div>
-          <div class="font-extrabold text-lg">Office Hours</div>
-          <div class="mt-4 text-sm text-slate-600 space-y-1">
-            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
-            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+
+          <div class="text-xl font-black">
+            Contact
           </div>
+
+          <div class="mt-5 space-y-3 text-white/70">
+
+            <div>
+              Taralabalu Badavane,
+              Davanagere
+            </div>
+
+            <div>
+              +91 99999 99999
+            </div>
+
+            <div>
+              maganurubasappaschool@gmail.com
+            </div>
+
+          </div>
+
         </div>
+
       </div>
 
-      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
-        <div>
-          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
-        </div>
-        <div>
-          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
-        </div>
+      <div
+        class="mt-16 border-t border-white/10 pt-8 text-sm text-white/50">
+
+        © 2026 Maganuru Basappa Public School.
+        All rights reserved.
+
       </div>
+
     </div>
+
   </footer>
 
-  <!-- WhatsApp Button -->
-  <a href="https://wa.me/919999999999?text=Hi,%20I%20am%20interested%20in%20academics%20and%20fees" target="_blank" rel="noopener"
-    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
-    title="Chat on WhatsApp">
-    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
-    </svg>
+  <!-- WHATSAPP -->
+  <a href="#"
+    class="fixed bottom-6 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-green-500 shadow-2xl transition hover:scale-110">
+
+    <i data-lucide="message-circle"
+      class="h-8 w-8 text-white"></i>
+
   </a>
 
-  <script src="assets/js/shared.js"></script>
+  <!-- SCRIPT -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    lucide.createIcons();
+
+    function showBoard(board) {
+
+      const cbseContent =
+        document.getElementById('cbseContent');
+
+      const stateContent =
+        document.getElementById('stateContent');
+
+      const cbseBtn =
+        document.getElementById('cbseBtn');
+
+      const stateBtn =
+        document.getElementById('stateBtn');
+
+      if (board === 'cbse') {
+
+        cbseContent.classList.remove('hidden');
+        stateContent.classList.add('hidden');
+
+        cbseBtn.classList.add('active-board');
+        stateBtn.classList.remove('active-board');
+
+      }
+
+      else {
+
+        stateContent.classList.remove('hidden');
+        cbseContent.classList.add('hidden');
+
+        stateBtn.classList.add('active-board');
+        cbseBtn.classList.remove('active-board');
+
+      }
+
+    }
+
+  </script>
+
 </body>
 
 </html>

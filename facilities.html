@@ -2,21 +2,63 @@
 <html lang="en">
 
 <head>
+
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Facilities & Campus — Maganuru Basappa Public School</title>
-  <meta name="description" content="State-of-the-art facilities including labs, playground, library, and transport." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1" />
 
+  <title>
+    Facilities & Campus — Maganuru Basappa Public School
+  </title>
+
+  <meta name="description"
+    content="Explore world-class campus facilities, smart classrooms, labs, sports, transport, and student amenities." />
+
+  <!-- Fonts -->
+  <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/shared.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    .global-bg {
-      background: linear-gradient(to bottom, rgb(248, 250, 252), rgb(219, 234, 254), white);
+
+    :root {
+      --brand-navy: #07111f;
+      --brand-navy-2: #0f2747;
+      --brand-gold: #c8a24a;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    .h-font {
+      font-family: 'Fraunces', serif;
+    }
+
+    .section-title {
+      letter-spacing: -0.03em;
+      line-height: 1;
     }
 
     .global-bg::before {
@@ -24,353 +66,868 @@
       position: fixed;
       inset: 0;
       z-index: -10;
+
       background:
-        radial-gradient(900px 500px at 20% 10%, rgba(15,42,95,0.12), transparent 60%),
-        radial-gradient(700px 420px at 85% 20%, rgba(11,27,58,0.08), transparent 60%),
-        radial-gradient(600px 400px at 50% 80%, rgba(200,162,74,0.06), transparent 70%),
-        linear-gradient(180deg, rgba(255,255,255,0.4), rgba(251,253,255,0.95));
-      pointer-events: none;
+        radial-gradient(circle at top left,
+          rgba(15,39,71,0.12),
+          transparent 40%),
+
+        radial-gradient(circle at bottom right,
+          rgba(200,162,74,0.08),
+          transparent 35%);
     }
+
+    .btn-primary {
+      background:
+        linear-gradient(135deg,
+          var(--brand-gold),
+          #e4c878);
+
+      color: #07111f;
+
+      transition: all .35s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+
+      box-shadow:
+        0 15px 30px rgba(200,162,74,0.25);
+    }
+
+    .nav-pill {
+      position: relative;
+      padding: 10px 16px;
+      border-radius: 999px;
+      transition: all .3s ease;
+    }
+
+    .nav-pill:hover {
+      background: rgba(15,23,42,0.05);
+    }
+
+    .nav-pill::after {
+      content: '';
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 5px;
+      height: 2px;
+      background: var(--brand-gold);
+      transform: scaleX(0);
+      transition: transform .3s ease;
+    }
+
+    .nav-pill:hover::after {
+      transform: scaleX(1);
+    }
+
+    .card-premium {
+      background: rgba(255,255,255,0.75);
+
+      backdrop-filter: blur(14px);
+
+      border: 1px solid rgba(255,255,255,0.3);
+
+      box-shadow:
+        0 10px 30px rgba(2,6,23,0.08),
+        0 2px 10px rgba(2,6,23,0.05);
+
+      transition: all .4s ease;
+    }
+
+    .card-premium:hover {
+      transform: translateY(-8px);
+
+      box-shadow:
+        0 25px 60px rgba(2,6,23,0.16);
+    }
+
+    .hero-overlay {
+      background:
+        linear-gradient(to right,
+          rgba(0,0,0,0.78),
+          rgba(0,0,0,0.45),
+          rgba(0,0,0,0.18));
+    }
+
+    .facility-image {
+      transition: transform .8s ease;
+    }
+
+    .card-premium:hover .facility-image {
+      transform: scale(1.08);
+    }
+
   </style>
+
 </head>
 
-<body class="text-slate-900 bg-white global-bg">
+<body class="global-bg">
 
-  <!-- Top CTA Bar -->
-  <div class="text-white sticky top-0 z-40" style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
-    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+  <!-- TOP BAR -->
+  <div class="sticky top-0 z-50 text-white"
+    style="background:linear-gradient(135deg,var(--brand-navy),var(--brand-navy-2));">
+
+    <div class="mx-auto max-w-7xl px-4 py-2 flex flex-col sm:flex-row gap-2 items-center justify-between">
+
       <div class="text-sm">
-        <span class="font-semibold">Admissions Open</span>
-        <span class="opacity-90">• Academic Year 2026–27</span>
+        Admissions Open • Academic Year 2026–27
       </div>
-      <div class="flex gap-2">
-        <a href="assets/md/mandatory-disclosure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
+
+      <div class="flex gap-3">
+
+        <a href="#"
+          class="rounded-lg bg-white/10 px-4 py-2 text-sm hover:bg-white/20 transition">
+
           Mandatory Disclosure
+
         </a>
-        <a href="assets/brochure/brochure.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 hover:bg-slate-100">
+
+        <a href="#"
+          class="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 transition">
+
           Download Brochure
+
         </a>
+
       </div>
+
     </div>
+
   </div>
 
-  <!-- Header / Navbar -->
-  <header class="sticky top-12 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
-    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
-      <a href="index.html" class="flex items-center gap-3 min-w-0 flex-1">
-        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-contain" />
-        <div class="min-w-0 flex flex-col">
-          <div class="font-extrabold tracking-tight text-[15px] sm:text-xl leading-tight h-font truncate">
-            Maganuru Basappa Public School
+  <!-- NAVBAR -->
+  <header class="sticky top-12 z-40 border-b border-white/10 bg-white/70 backdrop-blur-2xl">
+
+    <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+
+      <a href="index.html"
+        class="flex items-center gap-4">
+
+        <img
+          src="assets/img/images.jpg"
+          class="h-14 w-14 rounded-2xl object-contain shadow-lg"
+          alt="Logo" />
+
+        <div>
+
+          <div class="font-black text-lg leading-tight">
+            Maganuru Basappa
+            Public School
           </div>
-          <div class="text-[11px] sm:text-xs text-slate-600 truncate">
-            Taralabalu Badavane, Davanagere
+
+          <div class="text-xs text-slate-500">
+            Davanagere, Karnataka
           </div>
+
         </div>
+
       </a>
 
-      <nav class="hidden lg:flex items-center gap-1 text-sm">
-        <a class="nav-pill" href="about.html">About</a>
-        <a class="nav-pill" href="academics.html">Academics</a>
-        <a class="nav-pill" href="facilities.html">Facilities</a>
-        <a class="nav-pill" href="admissions.html">Admissions</a>
-        <a class="nav-pill" href="news-events.html">News & Events</a>
-        <a class="nav-pill" href="faq.html">FAQ</a>
-        <a class="nav-pill" href="contact.html">Contact</a>
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+
+        <a href="about.html"
+          class="nav-pill">
+
+          About
+
+        </a>
+
+        <a href="academics.html"
+          class="nav-pill">
+
+          Academics
+
+        </a>
+
+        <a href="facilities.html"
+          class="nav-pill text-amber-600">
+
+          Facilities
+
+        </a>
+
+        <a href="admissions.html"
+          class="nav-pill">
+
+          Admissions
+
+        </a>
+
+        <a href="contact.html"
+          class="nav-pill">
+
+          Contact
+
+        </a>
+
       </nav>
 
-      <div class="hidden lg:flex items-center gap-2">
-        <a href="admissions.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm font-semibold">
-          Apply / Enquire
-        </a>
-      </div>
+      <a href="admissions.html"
+        class="hidden lg:inline-flex items-center rounded-2xl btn-primary px-5 py-3 font-bold">
 
-      <button id="menuBtn" class="lg:hidden btn-primary shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold shadow-md active:scale-[0.98] transition" aria-expanded="false">
-        <span class="text-base leading-none">☰</span>
-        <span class="menu-label hidden sm:inline">Menu</span>
-      </button>
+        Apply Now
+
+      </a>
+
     </div>
 
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 bg-white">
-      <div class="mx-auto max-w-7xl px-4 py-3 grid gap-1 text-sm">
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="about.html">About</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="academics.html">Academics</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="facilities.html">Facilities</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="admissions.html">Admissions</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="news-events.html">News & Events</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="faq.html">FAQ</a>
-        <a class="px-3 py-2 rounded-lg hover:bg-slate-100" href="contact.html">Contact</a>
-        <a class="mt-2 btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold" href="admissions.html">
-          Apply / Enquire
-        </a>
-      </div>
-    </div>
   </header>
 
-  <!-- Page Title -->
-  <section class="py-12 border-b border-slate-200">
-    <div class="mx-auto max-w-7xl px-4">
-      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight h-font">Campus & Facilities</h1>
-      <p class="mt-3 text-lg text-slate-700">Modern infrastructure supporting world-class learning.</p>
+  <!-- HERO -->
+  <section class="relative h-[72vh] overflow-hidden">
+
+    <img
+      src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=1800&auto=format&fit=crop"
+      class="absolute inset-0 h-full w-full object-cover scale-105"
+      alt="Campus" />
+
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4">
+
+      <div class="max-w-3xl text-white">
+
+        <div
+          class="inline-flex rounded-full border border-white/20 bg-white/10 backdrop-blur px-5 py-2 text-sm font-semibold">
+
+          World-Class Infrastructure
+
+        </div>
+
+        <h1
+          class="section-title mt-8 text-5xl sm:text-7xl font-black h-font">
+
+          Campus &
+          Facilities
+
+        </h1>
+
+        <p
+          class="mt-8 max-w-2xl text-lg leading-relaxed text-white/80">
+
+          Modern classrooms, advanced laboratories,
+          sports infrastructure, transport, and
+          student-friendly facilities designed for
+          holistic development.
+
+        </p>
+
+        <div class="mt-10 flex flex-wrap gap-4">
+
+          <a href="#facilities"
+            class="btn-primary inline-flex rounded-2xl px-8 py-4 font-bold">
+
+            Explore Campus
+
+          </a>
+
+          <a href="contact.html"
+            class="inline-flex rounded-2xl border border-white/20
+            bg-white/10 px-8 py-4 font-bold backdrop-blur">
+
+            Book Campus Tour
+
+          </a>
+
+        </div>
+
+      </div>
+
     </div>
+
   </section>
 
-  <!-- Facilities Overview -->
-  <section class="py-14">
+  <!-- STATS -->
+  <section class="py-20">
+
     <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Our Campus Features</h2>
 
-      <div class="grid gap-6 md:grid-cols-2">
-        <!-- Spacious Classrooms -->
-        <div class="rounded-2xl overflow-hidden card-premium">
-          <img src="assets/img/classrooms/thumb.jpg" alt="Classrooms" class="h-48 w-full object-cover" />
-          <div class="p-6">
-            <h3 class="font-bold text-lg">Spacious Classrooms</h3>
-            <p class="mt-2 text-sm text-slate-700">
-              Well-ventilated, naturally-lit classrooms with modern furniture and interactive boards for engaging lessons.
-            </p>
-            <button onclick="openGallery('classrooms')" class="mt-4 text-sm font-semibold text-slate-900 hover:underline flex items-center gap-1">
-              View Gallery →
-            </button>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            25+
           </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Smart Classrooms
+          </div>
+
         </div>
 
-        <!-- Science Lab -->
-        <div class="rounded-2xl overflow-hidden card-premium">
-          <img src="assets/img/sciencelab/thumb.jpg" alt="Science Lab" class="h-48 w-full object-cover" />
-          <div class="p-6">
-            <h3 class="font-bold text-lg">Science Laboratory</h3>
-            <p class="mt-2 text-sm text-slate-700">
-              Fully equipped with experiments, microscopes, and safe handling practices for Physics, Chemistry & Biology.
-            </p>
-            <button onclick="openGallery('science')" class="mt-4 text-sm font-semibold text-slate-900 hover:underline flex items-center gap-1">
-              View Gallery →
-            </button>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            15+
           </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Advanced Labs
+          </div>
+
         </div>
 
-        <!-- Computer Lab -->
-        <div class="rounded-2xl overflow-hidden card-premium">
-          <img src="assets/img/computerlab/thumb.jpg" alt="Computer Lab" class="h-48 w-full object-cover" />
-          <div class="p-6">
-            <h3 class="font-bold text-lg">Computer Laboratory</h3>
-            <p class="mt-2 text-sm text-slate-700">
-              Modern computers, high-speed internet, and coding programs to build digital literacy from early years.
-            </p>
-            <button onclick="openGallery('computer')" class="mt-4 text-sm font-semibold text-slate-900 hover:underline flex items-center gap-1">
-              View Gallery →
-            </button>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            10K+
           </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Library Books
+          </div>
+
         </div>
 
-        <!-- Library -->
-        <div class="rounded-2xl overflow-hidden card-premium">
-          <img src="assets/img/library/thumb.jpg" alt="Library" class="h-48 w-full object-cover" />
-          <div class="p-6">
-            <h3 class="font-bold text-lg">Central Library</h3>
-            <p class="mt-2 text-sm text-slate-700">
-              10,000+ books covering fiction, reference, competitive exams, and digital resources for all age groups.
-            </p>
-            <button onclick="openGallery('library')" class="mt-4 text-sm font-semibold text-slate-900 hover:underline flex items-center gap-1">
-              View Gallery →
-            </button>
+        <div class="card-premium rounded-[32px] p-8 text-center">
+
+          <div class="text-5xl font-black text-amber-500">
+            20+
           </div>
+
+          <div class="mt-3 text-lg font-semibold">
+            Transport Routes
+          </div>
+
         </div>
 
-        <!-- Playground -->
-        <div class="rounded-2xl overflow-hidden card-premium">
-          <img src="assets/img/playground/thumb.jpg" alt="Playground" class="h-48 w-full object-cover" />
-          <div class="p-6">
-            <h3 class="font-bold text-lg">Sports Facilities</h3>
-            <p class="mt-2 text-sm text-slate-700">
-              Spacious playground for cricket, football, badminton, athletics, and outdoor activities with coaching.
-            </p>
-            <button onclick="openGallery('playground')" class="mt-4 text-sm font-semibold text-slate-900 hover:underline flex items-center gap-1">
-              View Gallery →
-            </button>
-          </div>
-        </div>
-
-        <!-- Transport -->
-        <div class="rounded-2xl overflow-hidden card-premium">
-          <img src="assets/img/transport/thumb.jpg" alt="Transport" class="h-48 w-full object-cover" />
-          <div class="p-6">
-            <h3 class="font-bold text-lg">Safe Transport</h3>
-            <p class="mt-2 text-sm text-slate-700">
-              Well-maintained buses with trained drivers, regular maintenance, and GPS tracking for parents' peace of mind.
-            </p>
-            <button onclick="openGallery('transport')" class="mt-4 text-sm font-semibold text-slate-900 hover:underline flex items-center gap-1">
-              View Gallery →
-            </button>
-          </div>
-        </div>
       </div>
+
     </div>
+
   </section>
 
-  <!-- Additional Amenities -->
-  <section class="py-14 bg-slate-50">
+  <!-- FACILITIES -->
+  <section id="facilities"
+    class="pb-24">
+
     <div class="mx-auto max-w-7xl px-4">
-      <h2 class="text-3xl font-extrabold tracking-tight mb-8">Additional Amenities</h2>
 
-      <div class="grid gap-4 md:grid-cols-2">
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
-            <span class="text-2xl">🍽️</span> Nutritious Meals
-          </h3>
-          <p class="text-sm text-slate-700">
-            Hygienic, balanced meals prepared daily with vegetables, proteins, and dairy. Special diets accommodated.
-          </p>
+      <div class="max-w-3xl">
+
+        <div
+          class="inline-flex rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold">
+
+          Campus Features
+
         </div>
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
-            <span class="text-2xl">🏥</span> Medical Care
-          </h3>
-          <p class="text-sm text-slate-700">
-            On-campus first aid facility, trained staff, and immediate support for student health & wellness.
-          </p>
-        </div>
+        <h2
+          class="section-title mt-6 text-5xl font-black h-font">
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
-            <span class="text-2xl">🔒</span> Security
-          </h3>
-          <p class="text-sm text-slate-700">
-            CCTV surveillance, trained security staff, controlled entry/exit, and emergency protocols in place.
-          </p>
-        </div>
+          Designed For
+          Modern Learning
 
-        <div class="rounded-2xl bg-white border border-slate-200 p-6">
-          <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
-            <span class="text-2xl">🎨</span> Art & Music Rooms
-          </h3>
-          <p class="text-sm text-slate-700">
-            Dedicated studios for painting, drawing, music lessons, and cultural programs with trained instructors.
-          </p>
-        </div>
+        </h2>
+
+        <p class="mt-6 text-lg leading-relaxed text-slate-700">
+
+          Our campus infrastructure combines
+          academics, innovation, sports, safety,
+          and student wellness.
+
+        </p>
+
       </div>
+
+      <div class="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+        <!-- CARD -->
+        <div class="card-premium overflow-hidden rounded-[32px]">
+
+          <div class="overflow-hidden">
+
+            <img
+              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop"
+              class="facility-image h-60 w-full object-cover"
+              alt="Classroom" />
+
+          </div>
+
+          <div class="p-8">
+
+            <div class="text-5xl">
+              🏫
+            </div>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Smart Classrooms
+            </h3>
+
+            <p class="mt-5 leading-relaxed text-slate-600">
+
+              Interactive digital classrooms
+              with smart boards, projectors,
+              and collaborative learning spaces.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="card-premium overflow-hidden rounded-[32px]">
+
+          <div class="overflow-hidden">
+
+            <img
+              src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1200&auto=format&fit=crop"
+              class="facility-image h-60 w-full object-cover"
+              alt="Science Lab" />
+
+          </div>
+
+          <div class="p-8">
+
+            <div class="text-5xl">
+              🔬
+            </div>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Science Laboratories
+            </h3>
+
+            <p class="mt-5 leading-relaxed text-slate-600">
+
+              Fully equipped Physics,
+              Chemistry & Biology labs
+              with hands-on practical learning.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="card-premium overflow-hidden rounded-[32px]">
+
+          <div class="overflow-hidden">
+
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+              class="facility-image h-60 w-full object-cover"
+              alt="Computer Lab" />
+
+          </div>
+
+          <div class="p-8">
+
+            <div class="text-5xl">
+              💻
+            </div>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Computer Lab
+            </h3>
+
+            <p class="mt-5 leading-relaxed text-slate-600">
+
+              Modern systems, coding labs,
+              robotics exposure, and digital literacy
+              for future-ready students.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="card-premium overflow-hidden rounded-[32px]">
+
+          <div class="overflow-hidden">
+
+            <img
+              src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1200&auto=format&fit=crop"
+              class="facility-image h-60 w-full object-cover"
+              alt="Library" />
+
+          </div>
+
+          <div class="p-8">
+
+            <div class="text-5xl">
+              📚
+            </div>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Central Library
+            </h3>
+
+            <p class="mt-5 leading-relaxed text-slate-600">
+
+              Extensive collection of academic,
+              fiction, competitive, and digital resources.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="card-premium overflow-hidden rounded-[32px]">
+
+          <div class="overflow-hidden">
+
+            <img
+              src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1200&auto=format&fit=crop"
+              class="facility-image h-60 w-full object-cover"
+              alt="Sports" />
+
+          </div>
+
+          <div class="p-8">
+
+            <div class="text-5xl">
+              ⚽
+            </div>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Sports Facilities
+            </h3>
+
+            <p class="mt-5 leading-relaxed text-slate-600">
+
+              Cricket, football, badminton,
+              athletics, indoor games,
+              and physical development programs.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="card-premium overflow-hidden rounded-[32px]">
+
+          <div class="overflow-hidden">
+
+            <img
+              src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=1200&auto=format&fit=crop"
+              class="facility-image h-60 w-full object-cover"
+              alt="Transport" />
+
+          </div>
+
+          <div class="p-8">
+
+            <div class="text-5xl">
+              🚌
+            </div>
+
+            <h3 class="mt-6 text-3xl font-black">
+              Safe Transport
+            </h3>
+
+            <p class="mt-5 leading-relaxed text-slate-600">
+
+              GPS-enabled buses with
+              experienced staff ensuring
+              student safety and convenience.
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
     </div>
+
   </section>
 
-  <!-- Lightbox Modal -->
-  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4" id="lightboxBackdrop">
-    <div class="bg-white rounded-2xl overflow-hidden max-w-4xl w-full max-h-[90vh] flex flex-col">
-      <!-- Header -->
-      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
-        <h3 id="lbTitle" class="font-bold text-lg">Gallery</h3>
-        <button id="lbClose" class="text-slate-500 hover:text-slate-900 text-2xl leading-none">×</button>
+  <!-- ADDITIONAL AMENITIES -->
+  <section class="bg-slate-50 py-24">
+
+    <div class="mx-auto max-w-7xl px-4">
+
+      <div class="max-w-3xl">
+
+        <div
+          class="inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold shadow">
+
+          Student Amenities
+
+        </div>
+
+        <h2
+          class="section-title mt-6 text-5xl font-black h-font">
+
+          Beyond Academics
+
+        </h2>
+
       </div>
 
-      <!-- Main Image -->
-      <div class="flex-1 flex items-center justify-center bg-slate-50 overflow-auto">
-        <img id="lbImg" src="" alt="" class="max-h-full max-w-full object-contain" />
-      </div>
+      <div class="mt-16 grid gap-8 md:grid-cols-2">
 
-      <!-- Counter & Navigation -->
-      <div class="border-t border-slate-200 px-6 py-4">
-        <div class="flex items-center justify-between mb-4">
-          <span id="lbCount" class="text-sm text-slate-600">1 / 3</span>
-          <div class="flex gap-2">
-            <button id="lbPrev" class="btn-primary rounded-lg px-3 py-2 text-sm font-semibold">← Prev</button>
-            <button id="lbNext" class="btn-primary rounded-lg px-3 py-2 text-sm font-semibold">Next →</button>
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🍽️
           </div>
+
+          <h3 class="mt-6 text-3xl font-black">
+            Nutritious Meals
+          </h3>
+
+          <p class="mt-5 leading-relaxed text-slate-600">
+
+            Balanced hygienic meals supporting
+            healthy growth and student wellness.
+
+          </p>
+
         </div>
 
-        <!-- Thumbnails -->
-        <div id="lbThumbs" class="flex gap-2 overflow-x-auto">
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🏥
+          </div>
+
+          <h3 class="mt-6 text-3xl font-black">
+            Medical Care
+          </h3>
+
+          <p class="mt-5 leading-relaxed text-slate-600">
+
+            First-aid facilities and trained
+            support staff ensuring student safety.
+
+          </p>
+
         </div>
+
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🔒
+          </div>
+
+          <h3 class="mt-6 text-3xl font-black">
+            Campus Security
+          </h3>
+
+          <p class="mt-5 leading-relaxed text-slate-600">
+
+            CCTV surveillance and controlled
+            campus access for a secure environment.
+
+          </p>
+
+        </div>
+
+        <div class="card-premium rounded-[32px] p-8">
+
+          <div class="text-5xl">
+            🎨
+          </div>
+
+          <h3 class="mt-6 text-3xl font-black">
+            Arts & Music
+          </h3>
+
+          <p class="mt-5 leading-relaxed text-slate-600">
+
+            Dedicated creative spaces for
+            arts, music, dance, and cultural development.
+
+          </p>
+
+        </div>
+
       </div>
+
     </div>
-  </div>
+
+  </section>
 
   <!-- CTA -->
-  <section class="py-12">
-    <div class="mx-auto max-w-7xl px-4 text-center">
-      <h2 class="text-2xl font-extrabold">Experience Our Campus</h2>
-      <p class="mt-2 text-slate-700">Schedule a campus visit to see our facilities firsthand.</p>
-      <div class="mt-6 flex gap-3 justify-center flex-wrap">
-        <a href="contact.html" class="btn-primary inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold">
-          Schedule Visit
-        </a>
-        <a href="admissions.html" class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold border border-slate-900 text-slate-900 hover:bg-slate-50">
-          Enroll Now
-        </a>
-      </div>
+  <section
+    class="relative overflow-hidden bg-[#07111f] py-24 text-white">
+
+    <div class="absolute inset-0 opacity-20">
+
+      <img
+        src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=1800&auto=format&fit=crop"
+        class="h-full w-full object-cover"
+        alt="" />
+
     </div>
+
+    <div class="relative z-10 mx-auto max-w-5xl px-4 text-center">
+
+      <div
+        class="inline-flex rounded-full bg-white/10 px-5 py-2 text-sm backdrop-blur">
+
+        Visit Our Campus
+
+      </div>
+
+      <h2
+        class="section-title mt-7 text-5xl font-black h-font">
+
+        Experience Learning
+        Beyond Classrooms
+
+      </h2>
+
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-white/70">
+
+        Discover a modern educational environment
+        built to inspire creativity, innovation,
+        and excellence.
+
+      </p>
+
+      <div class="mt-10 flex justify-center gap-4 flex-wrap">
+
+        <a href="contact.html"
+          class="rounded-2xl bg-white px-8 py-4 font-black text-slate-900 transition hover:scale-105">
+
+          Schedule Campus Tour
+
+        </a>
+
+        <a href="admissions.html"
+          class="rounded-2xl border border-white/20 bg-white/10 px-8 py-4 font-bold backdrop-blur hover:bg-white/20">
+
+          Apply Now
+
+        </a>
+
+      </div>
+
+    </div>
+
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-200/60 bg-transparent">
-    <div class="mx-auto max-w-7xl px-4 py-12">
-      <div class="grid gap-10 lg:grid-cols-3">
+  <!-- FOOTER -->
+  <footer class="bg-[#050c18] text-white">
+
+    <div class="mx-auto max-w-7xl px-4 py-20">
+
+      <div class="grid gap-12 lg:grid-cols-3">
+
         <div>
-          <div class="font-extrabold text-lg">Contact Us</div>
-          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            #2037, Basava Mantapa,<br>
-            Taralabalu Badavane,<br>
-            Vidyanagara, Davanagere – 577005<br>
-            Karnataka
+
+          <div class="text-2xl font-black">
+            Maganuru Basappa
+            Public School
+          </div>
+
+          <p class="mt-5 leading-relaxed text-white/70">
+
+            Empowering students with academic excellence,
+            innovation, leadership, and strong values.
+
           </p>
-          <div class="mt-4 space-y-2 text-sm">
-            <p>
-              <span class="font-semibold text-slate-900">Email:</span>
-              <a href="mailto:maganurubasappaschool@gmail.com" class="text-slate-700 hover:underline">
-                maganurubasappaschool@gmail.com
-              </a>
-            </p>
-            <p>
-              <span class="font-semibold text-slate-900">Phone:</span>
-              <a href="tel:+919999999999" class="text-slate-700 hover:underline">
-                +91 99999 99999
-              </a>
-            </p>
-          </div>
+
         </div>
 
         <div>
-          <div class="font-extrabold text-lg">Quick Links</div>
-          <div class="mt-4 grid grid-cols-2 gap-y-2 text-sm text-slate-700">
-            <a class="hover:underline" href="about.html">About</a>
-            <a class="hover:underline" href="academics.html">Academics</a>
-            <a class="hover:underline" href="facilities.html">Facilities</a>
-            <a class="hover:underline" href="admissions.html">Admissions</a>
-            <a class="hover:underline" href="results.html">Results</a>
-            <a class="hover:underline" href="news-events.html">News & Events</a>
+
+          <div class="text-xl font-black">
+            Quick Links
           </div>
+
+          <div class="mt-5 grid gap-3 text-white/70">
+
+            <a href="about.html"
+              class="hover:text-white">
+              About
+            </a>
+
+            <a href="academics.html"
+              class="hover:text-white">
+              Academics
+            </a>
+
+            <a href="facilities.html"
+              class="hover:text-white">
+              Facilities
+            </a>
+
+            <a href="contact.html"
+              class="hover:text-white">
+              Contact
+            </a>
+
+          </div>
+
         </div>
 
         <div>
-          <div class="font-extrabold text-lg">Office Hours</div>
-          <div class="mt-4 text-sm text-slate-600 space-y-1">
-            <div>Mon–Sat: <span class="text-slate-900 font-medium">9:00 AM – 4:00 PM</span></div>
-            <div>Sunday: <span class="text-slate-900 font-medium">Closed</span></div>
+
+          <div class="text-xl font-black">
+            Contact
           </div>
+
+          <div class="mt-5 space-y-3 text-white/70">
+
+            <div>
+              Taralabalu Badavane,
+              Davanagere
+            </div>
+
+            <div>
+              +91 99999 99999
+            </div>
+
+            <div>
+              school@gmail.com
+            </div>
+
+          </div>
+
         </div>
+
       </div>
 
-      <div class="mt-12 pt-6 border-t border-slate-200 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500">
-        <div>
-          © <span id="year"></span> Maganuru Basappa Public School. All rights reserved.
-        </div>
-        <div>
-          Built by <a href="https://sidtech.in" target="_blank" rel="noopener" class="font-semibold text-slate-700 hover:text-slate-900 hover:underline transition">SidTech</a>
-        </div>
+      <div
+        class="mt-16 border-t border-white/10 pt-8 text-sm text-white/50">
+
+        © 2026 Maganuru Basappa Public School.
+        All rights reserved.
+
       </div>
+
     </div>
+
   </footer>
 
-  <!-- WhatsApp Button -->
-  <a href="https://wa.me/919999999999?text=Hi,%20I%20would%20like%20to%20visit%20the%20campus" target="_blank" rel="noopener"
-    class="fixed bottom-6 right-6 z-40 rounded-full bg-green-500 p-4 text-white shadow-lg hover:bg-green-600 transition active:scale-95"
-    title="Chat on WhatsApp">
-    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378 9.9 9.9 0 00-3.086 2.54 9.874 9.874 0 001.469 15.372 9.898 9.898 0 006.474 2.257h.005c5.461 0 9.905-4.448 9.905-9.91 0-2.637-.848-5.073-2.554-7.146A9.86 9.86 0 0012.04 6.979z"/>
-    </svg>
+  <!-- WHATSAPP -->
+  <a href="#"
+    class="fixed bottom-6 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-green-500 shadow-2xl transition hover:scale-110">
+
+    <i data-lucide="message-circle"
+      class="h-8 w-8 text-white"></i>
+
   </a>
 
-  <script src="assets/js/shared.js"></script>
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    lucide.createIcons();
+
+  </script>
+
 </body>
 
 </html>
